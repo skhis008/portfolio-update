@@ -151,17 +151,17 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25 }}
-        className="p-7 sm:p-9 rounded-[32px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-6 select-none"
+        className="p-5 sm:p-7 rounded-[28px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-4 select-none"
       >
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b-2 border-[#E2E8F0]/10">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b-2 border-[#E2E8F0]/10">
           <div className="flex items-center gap-4">
-            <div className="w-14 h-14 rounded-2xl border-2 border-[#E2E8F0] flex items-center justify-center shadow-[3px_3px_0px_#0B1120] bg-[#131C2E] text-[#38BDF8]">
-              <ShieldAlert className="w-8 h-8" />
+            <div className="w-11 h-11 rounded-2xl border-2 border-[#E2E8F0] flex items-center justify-center shadow-[3px_3px_0px_#0B1120] bg-[#131C2E] text-[#38BDF8]">
+              <ShieldAlert className="w-6 h-6" />
             </div>
 
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-2xl sm:text-4xl font-black text-[#E2E8F0] tracking-tight">
+                <span className="text-xl sm:text-3xl font-black text-[#E2E8F0] tracking-tight">
                   Cyber Security
                 </span>
                 <span className="text-sm font-mono font-bold px-2.5 py-0.5 rounded-lg bg-[#131C2E] text-[#38BDF8] border border-[#38BDF8]">
@@ -186,19 +186,19 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#94A3B8]">
             Exploration Focus
           </div>
-          <p className="text-base sm:text-lg text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
+          <p className="text-sm sm:text-base text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
             Cyber security areas in preparation include Web Application Security (OWASP Top 10), Network Traffic Analysis, Capture The Flag (CTF), and Linux System Security.
           </p>
         </div>
 
         {/* security toolkit cards */}
-        <div className="space-y-3 pt-2">
+        <div className="space-y-2 pt-1">
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
             Prepared Domains
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <div className="p-4 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Lock className="w-4 h-4 text-[#38BDF8]" />
                 <span>Web App Security</span>
@@ -208,7 +208,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
               </p>
             </div>
 
-            <div className="p-4 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
+            <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Terminal className="w-4 h-4 text-[#94A3B8]" />
                 <span>Network Analysis</span>
@@ -218,7 +218,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
               </p>
             </div>
 
-            <div className="p-4 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
+            <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Activity className="w-4 h-4 text-[#7DD3FC]" />
                 <span>Linux Security</span>
@@ -246,25 +246,25 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25 }}
-        className="p-7 sm:p-9 rounded-[32px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-6 select-none"
+        className="p-5 sm:p-7 rounded-[28px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-4 select-none"
       >
         {/* inspector header */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b-2 border-[#E2E8F0]/10">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b-2 border-[#E2E8F0]/10">
           <div className="flex items-center gap-4">
             <div
-              className="w-14 h-14 rounded-2xl border-2 border-[#E2E8F0] flex items-center justify-center shadow-[3px_3px_0px_#0B1120] bg-[#18253D]"
+              className="w-11 h-11 rounded-2xl border-2 border-[#E2E8F0] flex items-center justify-center shadow-[3px_3px_0px_#0B1120] bg-[#18253D]"
               style={{ color: selectedTech.color }}
             >
               {Icon ? (
-                <Icon size={30} color={selectedTech.color} />
+                <Icon size={24} color={selectedTech.color} />
               ) : (
-                <Code2 className="w-7 h-7 text-[#E2E8F0]" />
+                <Code2 className="w-6 h-6 text-[#E2E8F0]" />
               )}
             </div>
 
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-2xl sm:text-4xl font-black text-[#E2E8F0] tracking-tight">
+                <span className="text-xl sm:text-3xl font-black text-[#E2E8F0] tracking-tight">
                   {selectedTech.name}
                 </span>
                 <span className="text-sm font-mono font-bold px-2.5 py-0.5 rounded-lg bg-[#7DD3FC] text-[#0B1120] border border-[#E2E8F0]">
@@ -292,13 +292,13 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#94A3B8]">
             Usage
           </div>
-          <p className="text-base sm:text-lg text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
+          <p className="text-sm sm:text-base text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
             {selectedTech.usageContext}
           </p>
         </div>
 
         {/* connected portfolio projects */}
-        <div className="space-y-3 pt-2">
+        <div className="space-y-2 pt-1">
           <div className="flex items-center justify-between">
             <span className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
               Used in Projects
@@ -308,12 +308,12 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {relatedProjects.map((proj) => (
               <div
                 key={proj.id}
                 onClick={() => onSelectProject(proj.id)}
-                className="p-4 rounded-2xl bg-[#18253D] hover:bg-[#1E3A5F] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[4px_4px_0px_#0B1120] transition-all cursor-pointer group flex flex-col justify-between"
+                className="p-3 rounded-2xl bg-[#18253D] hover:bg-[#1E3A5F] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[4px_4px_0px_#0B1120] transition-all cursor-pointer group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between text-xs font-mono font-bold text-[#94A3B8] uppercase pb-1">
@@ -321,15 +321,15 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
                     <ArrowUpRight className="w-3.5 h-3.5 text-[#E2E8F0] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
 
-                  <h4 className="text-base font-black text-[#E2E8F0] tracking-tight group-hover:text-[#94A3B8] transition-colors">
+                  <h4 className="text-sm font-black text-[#E2E8F0] tracking-tight group-hover:text-[#94A3B8] transition-colors">
                     {proj.title}
                   </h4>
-                  <p className="text-sm text-[#CBD5E1] line-clamp-2 mt-1 font-medium leading-tight">
+                  <p className="text-xs text-[#CBD5E1] line-clamp-2 mt-1 font-medium leading-tight">
                     {proj.summary}
                   </p>
                 </div>
 
-                <div className="mt-3 pt-2 border-t border-[#E2E8F0]/15 text-sm font-mono font-bold text-[#94A3B8]">
+                <div className="mt-2 pt-1.5 border-t border-[#E2E8F0]/15 text-sm font-mono font-bold text-[#94A3B8]">
                   {proj.role.split('(')[0]}
                 </div>
               </div>
@@ -347,9 +347,9 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.25 }}
-      className="p-7 sm:p-9 rounded-[32px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-6 select-none"
+      className="p-5 sm:p-7 rounded-[28px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[8px_8px_0px_#0B1120] space-y-4 select-none"
     >
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b-2 border-[#E2E8F0]/10">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b-2 border-[#E2E8F0]/10">
         <div>
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-1 rounded-xl bg-[#38BDF8] text-[#0B1120] text-sm font-mono font-black border border-[#E2E8F0]">
@@ -359,7 +359,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
               {layerInfo.role}
             </span>
           </div>
-          <h3 className="text-2xl sm:text-4xl font-black text-[#E2E8F0] tracking-tight mt-1.5">
+          <h3 className="text-xl sm:text-3xl font-black text-[#E2E8F0] tracking-tight mt-1.5">
             {layerInfo.title}
           </h3>
         </div>
@@ -369,7 +369,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
         </div>
       </div>
 
-      <p className="text-base sm:text-lg text-[#CBD5E1] font-medium leading-relaxed">
+      <p className="text-sm sm:text-base text-[#CBD5E1] font-medium leading-relaxed">
         {layerInfo.description}
       </p>
 
@@ -379,11 +379,11 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
           Core Focus
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
           {layerInfo.guarantees.map((guarantee, idx) => (
             <div
               key={idx}
-              className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] flex items-center gap-2.5 text-sm font-mono font-bold text-[#E2E8F0]"
+              className="p-2.5 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] flex items-center gap-2 text-sm font-mono font-bold text-[#E2E8F0]"
             >
               <CheckCircle2 className="w-4 h-4 text-[#7DD3FC] shrink-0" />
               <span>{guarantee}</span>

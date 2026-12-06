@@ -59,18 +59,18 @@ export const PipelineFlowPresets: React.FC<PipelineFlowPresetsProps> = ({
   ];
 
   return (
-    <div className="space-y-2.5">
+    <div className="space-y-2">
       <div className="flex items-center justify-between">
-        <span className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
+        <span className="text-xs sm:text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
           Category
         </span>
-        <span className="text-sm font-mono text-[#94A3B8]">
+        <span className="text-xs sm:text-sm font-mono text-[#94A3B8]">
           Choose a stack category
         </span>
       </div>
 
       {/* domain filter buttons */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
         {domains.map((domain) => {
           const Icon = domain.icon;
           const isActive = activeDomain === domain.id;
@@ -80,7 +80,7 @@ export const PipelineFlowPresets: React.FC<PipelineFlowPresetsProps> = ({
               <div
                 key={domain.id}
                 title="The Cyber Security module is in preparation"
-                className="p-3 rounded-2xl border-2 border-dashed border-[#94A3B8] bg-[#18253D]/70 text-left opacity-50 cursor-not-allowed select-none flex flex-col justify-between"
+                className="p-2.5 rounded-2xl border-2 border-dashed border-[#94A3B8] bg-[#18253D]/70 text-left opacity-50 cursor-not-allowed select-none flex flex-col justify-between"
               >
                 <div className="flex items-center justify-between">
                   <div className="w-7 h-7 rounded-lg border border-[#94A3B8] flex items-center justify-center bg-[#CBD5E1] text-[#94A3B8]">
@@ -92,7 +92,7 @@ export const PipelineFlowPresets: React.FC<PipelineFlowPresetsProps> = ({
                   </span>
                 </div>
 
-                <div className="mt-2 text-sm font-bold text-[#94A3B8] tracking-tight leading-tight">
+                <div className="mt-1.5 text-xs sm:text-sm font-bold text-[#94A3B8] tracking-tight leading-tight">
                   {domain.label}
                 </div>
               </div>
@@ -104,7 +104,7 @@ export const PipelineFlowPresets: React.FC<PipelineFlowPresetsProps> = ({
               key={domain.id}
               type="button"
               onClick={() => onSelectDomain(domain.id)}
-              className={`p-3 rounded-2xl border-2 border-[#E2E8F0] text-left transition-all duration-200 cursor-pointer select-none flex flex-col justify-between ${
+              className={`p-2.5 rounded-2xl border-2 border-[#E2E8F0] text-left transition-all duration-200 cursor-pointer select-none flex flex-col justify-between ${
                 isActive
                   ? 'bg-[#7DD3FC] shadow-[4px_4px_0px_#0B1120] translate-x-0.5 translate-y-0.5'
                   : 'bg-[#131C2E] shadow-[2px_2px_0px_#0B1120] hover:bg-[#18253D] hover:shadow-[4px_4px_0px_#0B1120]'
@@ -125,7 +125,7 @@ export const PipelineFlowPresets: React.FC<PipelineFlowPresetsProps> = ({
               </div>
 
               <div
-                className={`mt-2 text-sm font-black tracking-tight leading-tight ${
+                className={`mt-1.5 text-xs sm:text-sm font-black tracking-tight leading-tight ${
                   isActive ? 'text-[#0B1120]' : 'text-[#E2E8F0]'
                 }`}
               >

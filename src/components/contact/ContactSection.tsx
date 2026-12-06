@@ -59,17 +59,17 @@ export const ContactSection: React.FC = () => {
   return (
     <section
       id="contact"
-      className="relative z-20 -mt-1 w-full overflow-hidden py-24 text-[#E2E8F0] select-none sm:py-28"
+      className="relative z-20 -mt-1 w-full overflow-hidden py-20 text-[#E2E8F0] select-none sm:py-24"
     >
-      <div className="relative z-10 mx-auto max-w-5xl space-y-6 px-4 sm:space-y-8 sm:px-12">
+      <div className="relative z-10 mx-auto max-w-5xl space-y-5 px-4 sm:space-y-6 sm:px-12">
         <motion.div
           initial={{ opacity: 0, y: 36 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.75, type: 'spring', stiffness: 150, damping: 28 }}
-          className="space-y-6 rounded-[24px] border border-[#24324D] bg-[#0D1828] p-5 shadow-[0_28px_90px_rgba(0,0,0,0.35)] sm:space-y-8 sm:rounded-[36px] sm:p-10"
+          className="space-y-5 rounded-[28px] border border-[#24324D] bg-[#0D1828] p-5 shadow-[0_28px_90px_rgba(0,0,0,0.35)] sm:space-y-6 sm:rounded-[36px] sm:p-9"
         >
-          <div className="space-y-4">
+          <div className="space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex w-fit items-center gap-2 rounded-lg border border-[#38BDF8]/30 bg-[#38BDF8]/10 px-3 py-1.5 text-xs font-mono font-black text-[#7DD3FC] sm:text-sm">
                 <MessageSquare className="h-3.5 w-3.5" />
@@ -82,7 +82,7 @@ export const ContactSection: React.FC = () => {
               </div>
             </div>
 
-            <div className="space-y-2">
+            <div className="space-y-2.5">
               <h2 className="max-w-3xl text-3xl font-black leading-[1.08] tracking-tight text-[#F8FAFC] sm:text-5xl lg:text-6xl">
                 Let's Build Something <span className="text-[#7DD3FC]">Together</span>
               </h2>
@@ -98,9 +98,9 @@ export const ContactSection: React.FC = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: 0.1 }}
-              className="flex flex-col justify-between space-y-5 rounded-2xl border border-[#24324D] bg-[#0B1120] p-4 sm:rounded-3xl sm:p-6 md:col-span-7"
+              className="flex flex-col justify-between space-y-5 rounded-2xl border border-[#24324D] bg-[#0B1120] p-5 sm:rounded-3xl sm:p-6 md:col-span-7"
             >
-              <div className="space-y-3">
+              <div className="space-y-3.5">
                 <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#94A3B8] sm:text-sm">
                   Choose a Discussion Topic
                 </div>
@@ -113,7 +113,7 @@ export const ContactSection: React.FC = () => {
                         key={topic.id}
                         type="button"
                         onClick={() => setSelectedTopic(topic)}
-                        className={`rounded-lg border px-2.5 py-1.5 text-xs font-mono font-bold transition-colors cursor-pointer sm:px-3 sm:text-sm ${
+                        className={`rounded-lg border px-3 py-1.5 text-xs font-mono font-bold transition-colors cursor-pointer sm:px-4 sm:text-sm ${
                           isSelected
                             ? 'border-[#38BDF8] bg-[#38BDF8] text-[#0B1120]'
                             : 'border-[#24324D] bg-[#101B2C] text-[#CBD5E1] hover:border-[#38BDF8]/60 hover:text-[#E2E8F0]'
@@ -126,9 +126,9 @@ export const ContactSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="space-y-2.5 border-t border-[#24324D] pt-4">
+              <div className="space-y-2 border-t border-[#24324D] pt-3">
                 <div className="flex flex-col gap-2.5 lg:flex-row lg:items-stretch">
-                  <div className="flex min-w-0 flex-1 items-start gap-2.5 rounded-xl border border-[#24324D] bg-[#101B2C] p-3 sm:p-3.5">
+                  <div className="flex min-w-0 flex-1 items-start gap-2.5 rounded-xl border border-[#24324D] bg-[#101B2C] p-3 sm:p-4">
                     <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#7DD3FC]" />
                     <div className="min-w-0 flex-1">
                       <span className="block text-[10px] font-mono font-bold uppercase tracking-wider text-[#64748B]">
@@ -159,7 +159,7 @@ export const ContactSection: React.FC = () => {
 
                   <a
                     href={mailtoLink}
-                    className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border-2 border-[#38BDF8] bg-[#38BDF8] px-4 py-2.5 text-sm font-mono font-black text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:px-5 sm:py-3 sm:text-base lg:w-auto"
+                    className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border-2 border-[#38BDF8] bg-[#38BDF8] px-4 py-2.5 text-sm font-mono font-black text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:px-5 sm:py-3 lg:w-auto"
                   >
                     <Send className="h-4 w-4 shrink-0" />
                     <span>Send Email</span>
@@ -181,7 +181,7 @@ export const ContactSection: React.FC = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: 0.16 }}
               style={{ perspective: '800px' }}
-              className="min-h-[240px] md:col-span-5"
+              className="min-h-[260px] md:col-span-5"
             >
               <motion.div
                 style={{ transformStyle: 'preserve-3d' }}
@@ -191,15 +191,15 @@ export const ContactSection: React.FC = () => {
               >
                 <div
                   style={{ backfaceVisibility: 'hidden' }}
-                  className="flex h-full w-full flex-col justify-between space-y-4 rounded-2xl border border-[#24324D] bg-[#0B1120] p-4 sm:rounded-3xl sm:p-6"
+                  className="flex h-full w-full flex-col justify-between space-y-4 rounded-2xl border border-[#24324D] bg-[#0B1120] p-5 sm:rounded-3xl sm:p-6"
                 >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#24324D] bg-[#101B2C] p-2.5 sm:p-3">
+                  <div className="space-y-3.5">
+                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#24324D] bg-[#101B2C] p-3 sm:p-4">
                       <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#94A3B8] sm:text-sm">
                         <Clock className="h-4 w-4 text-[#7DD3FC]" />
                         <span>Local Time (WIB)</span>
                       </div>
-                      <span className="text-sm font-mono font-black tabular-nums text-[#E2E8F0] sm:text-base">
+                      <span className="text-sm font-mono font-black tabular-nums text-[#E2E8F0] sm:text-lg">
                         {currentTime || '16:00:00'}
                       </span>
                     </div>
@@ -230,7 +230,7 @@ export const ContactSection: React.FC = () => {
                         href={profileData.contact.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-center justify-between rounded-xl border border-[#24324D] bg-[#101B2C] p-2.5 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] sm:text-sm"
+                        className="group flex items-center justify-between rounded-xl border border-[#24324D] bg-[#101B2C] p-3 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] sm:text-sm"
                       >
                         <div className="flex items-center gap-1.5">
                           <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
@@ -245,7 +245,7 @@ export const ContactSection: React.FC = () => {
                         href={profileData.contact.linkedin}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-center justify-between rounded-xl border border-[#24324D] bg-[#101B2C] p-2.5 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] sm:text-sm"
+                        className="group flex items-center justify-between rounded-xl border border-[#24324D] bg-[#101B2C] p-3 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] sm:text-sm"
                       >
                         <div className="flex items-center gap-1.5">
                           <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
@@ -264,7 +264,7 @@ export const ContactSection: React.FC = () => {
                     backfaceVisibility: 'hidden',
                     transform: 'rotateY(180deg)'
                   }}
-                  className="absolute inset-0 flex flex-col justify-between space-y-3 rounded-2xl border border-[#24324D] bg-[#0B1120] p-4 sm:rounded-3xl sm:p-6"
+                  className="absolute inset-0 flex flex-col justify-between space-y-4 rounded-2xl border border-[#24324D] bg-[#0B1120] p-5 sm:rounded-3xl sm:p-6"
                 >
                   <div className="space-y-2">
                     <span className="flex items-center gap-1.5 text-xs font-mono font-black uppercase text-[#7DD3FC] sm:text-sm">
@@ -313,7 +313,7 @@ export const ContactSection: React.FC = () => {
             <button
               type="button"
               onClick={scrollToTop}
-              className="flex items-center justify-center gap-1.5 rounded-xl border border-[#24324D] bg-[#101B2C] px-4 py-2 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] cursor-pointer sm:text-sm"
+              className="flex items-center justify-center gap-1.5 rounded-xl border border-[#24324D] bg-[#101B2C] px-3 py-1.5 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] cursor-pointer sm:text-sm"
             >
               <span>Back to Top</span>
               <ArrowUp className="h-3.5 w-3.5" />

@@ -189,7 +189,7 @@ const sectionThemes: Record<string, NavbarThemeConfig> = {
 
 const navItems = [
   { label: 'Profile', id: 'about' },
-  { label: 'Case Studies', id: 'projects' },
+  { label: 'Projects', id: 'projects' },
   { label: 'Tech Stack', id: 'stack' },
   { label: 'Activity', id: 'activity' },
   { label: 'Journey', id: 'journey' },

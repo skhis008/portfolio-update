@@ -32,13 +32,13 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
               transition: { type: 'spring', stiffness: 170, damping: 28 }
             }
       }
-      className="relative w-full flex flex-col items-center lg:items-start gap-6"
+      className="relative w-full flex flex-col items-center lg:items-start gap-4"
     >
       <div
         {...tiltProps}
-        className="relative w-full max-w-sm rounded-[32px] p-3.5 bg-[#131C2E] border border-[#24324d] shadow-2xl shadow-[#0B1120]/8 group cursor-pointer"
+        className="relative w-full max-w-[320px] rounded-[26px] p-3 bg-[#131C2E] border border-[#24324d] shadow-2xl shadow-[#0B1120]/8 group cursor-pointer"
       >
-        <div className="relative aspect-[3/4] w-full rounded-[24px] overflow-hidden bg-[#131C2E] border border-[#24324d] flex items-center justify-center">
+        <div className="relative aspect-[4/5] w-full rounded-[20px] overflow-hidden bg-[#131C2E] border border-[#24324d] flex items-center justify-center">
           <img
             src={profileData.avatarUrl || '/avatar.svg'}
             alt={profileData.name}
@@ -51,17 +51,17 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
 
           <div className="absolute inset-0 bg-gradient-to-t from-[#0B1120]/75 via-transparent to-transparent opacity-65 pointer-events-none" />
 
-          <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-[#131C2E]/90 border border-[#24324d] backdrop-blur-md shadow-sm">
-            <div className="text-base font-bold text-[#E2E8F0]">
+          <div className="absolute bottom-3 left-3 right-3 p-2.5 rounded-xl bg-[#131C2E]/90 border border-[#24324d] backdrop-blur-md shadow-sm">
+            <div className="text-sm font-bold text-[#E2E8F0]">
               {profileData.name}
             </div>
-            <div className="text-sm text-[#CBD5E1] font-mono mt-0.5">
+            <div className="text-xs text-[#CBD5E1] font-mono mt-0.5">
               {profileData.education}
             </div>
           </div>
         </div>
 
-        <div className="mt-3 px-2 flex items-center justify-between text-sm font-mono text-[#CBD5E1]">
+        <div className="mt-2.5 px-2 flex items-center justify-between text-xs font-mono text-[#CBD5E1]">
           <span>PROFILE PHOTO</span>
           <span>ALIF FAHRI OCTAVIANTO</span>
         </div>
@@ -70,7 +70,7 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
       {/* Location & Operating Environment */}
       <motion.div
         animate={isFlooded ? { rotate: 12, x: 24, y: 30 } : { rotate: 0, x: 0, y: 0 }}
-        className="w-full max-w-sm p-4 rounded-2xl bg-[#131C2E] border border-[#24324d] flex items-center justify-between text-sm font-mono text-[#E2E8F0] shadow-sm"
+        className="w-full max-w-[320px] p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] flex items-center justify-between text-xs sm:text-sm font-mono text-[#E2E8F0] shadow-sm"
       >
         <div className="flex items-center gap-2">
           <MapPin className="w-4 h-4 text-[#CBD5E1]" />

@@ -14,6 +14,7 @@
 
   html {
     scroll-behavior: auto;
+    font-size: 15px;
     font-family: 'Inter', system-ui, sans-serif;
   }
 

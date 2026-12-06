@@ -1,3 +1,2 @@
-src/lib/legacy/
-build/
-.svelte-kit/
+src/
+dist/

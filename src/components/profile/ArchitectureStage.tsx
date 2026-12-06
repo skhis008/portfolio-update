@@ -57,10 +57,10 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
             transition: { type: 'spring', stiffness: 170, damping: 28 }
           }
       }
-      className="w-full flex flex-col gap-6"
+      className="w-full flex flex-col gap-4"
     >
       {/* Selector Tabs */}
-      <div className="grid grid-cols-3 gap-2.5 p-1.5 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm">
+      <div className="grid grid-cols-3 gap-2 p-1.5 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm">
         {pillars.map((pillar, idx) => (
           <motion.button
             key={pillar.id}
@@ -75,18 +75,18 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
                 }
                 : { rotate: 0, y: 0, x: 0 }
             }
-            className={`flex flex-col items-center justify-center p-3 rounded-xl text-center transition-all cursor-pointer ${activePillar === idx
+            className={`flex flex-col items-center justify-center p-2 rounded-xl text-center transition-all cursor-pointer ${activePillar === idx
               ? 'bg-[#18253D] text-white shadow-md'
               : 'hover:bg-[#7DD3FC] text-[#94A3B8] hover:text-[#0B1120]'
               }`}
           >
             <span
-              className={`text-sm font-mono font-bold block ${activePillar === idx ? 'text-white' : 'text-[#CBD5E1]'
+              className={`text-xs sm:text-sm font-mono font-bold block ${activePillar === idx ? 'text-white' : 'text-[#CBD5E1]'
                 }`}
             >
               0{idx + 1}
             </span>
-            <span className="text-sm font-bold leading-tight mt-0.5">
+            <span className="text-xs sm:text-sm font-bold leading-tight mt-0.5">
               {pillar.id.toUpperCase()}
             </span>
           </motion.button>
@@ -94,45 +94,45 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
       </div>
 
       {/* Active Pillar */}
-      <div className="relative min-h-[305px] sm:min-h-[315px] rounded-[32px] bg-[#131C2E] border border-[#24324d] shadow-xl shadow-[#0B1120]/6 overflow-hidden">
+      <div className="relative min-h-[250px] sm:min-h-[260px] rounded-[28px] bg-[#131C2E] border border-[#24324d] shadow-xl shadow-[#0B1120]/6 overflow-hidden">
         <motion.div
           key={activePillar}
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.22, ease: 'easeOut' }}
-          className="p-7 sm:p-9 h-full flex flex-col justify-between space-y-5"
+          className="p-5 sm:p-6 h-full flex flex-col justify-between space-y-3"
         >
           <div>
             <div className="flex items-start justify-between gap-4">
               <div className="flex items-center gap-3.5">
-                <div className="p-3 rounded-2xl bg-[#7DD3FC] border border-[#24324d] shadow-sm shrink-0">
+                <div className="p-2.5 rounded-2xl bg-[#7DD3FC] border border-[#24324d] shadow-sm shrink-0">
                   {pillars[activePillar].icon}
                 </div>
                 <div>
-                  <span className="text-sm font-mono font-bold text-[#CBD5E1]">
+                  <span className="text-xs sm:text-sm font-mono font-bold text-[#CBD5E1]">
                     {pillars[activePillar].subtitle}
                   </span>
-                  <h3 className="text-xl sm:text-2xl font-black text-[#E2E8F0] mt-0.5">
+                  <h3 className="text-lg sm:text-xl font-black text-[#E2E8F0] mt-0.5">
                     {pillars[activePillar].title}
                   </h3>
                 </div>
               </div>
             </div>
 
-            <p className="mt-4 text-base sm:text-lg text-[#94A3B8] leading-relaxed">
+            <p className="mt-3 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
               {pillars[activePillar].desc}
             </p>
           </div>
 
-          <div className="pt-4 border-t border-[#24324d]">
-            <span className="text-sm font-mono font-bold text-[#CBD5E1] block mb-2.5">
+          <div className="pt-3 border-t border-[#24324d]">
+            <span className="text-xs sm:text-sm font-mono font-bold text-[#CBD5E1] block mb-2">
               TECH STACK:
             </span>
             <div className="flex flex-wrap gap-2">
               {pillars[activePillar].tags.map((t) => (
                 <span
                   key={t}
-                  className="px-3.5 py-1.5 rounded-xl bg-[#7DD3FC] text-sm font-mono font-semibold text-[#0B1120] border border-[#24324d] shadow-xs"
+                  className="px-2.5 py-1 rounded-xl bg-[#7DD3FC] text-xs sm:text-sm font-mono font-semibold text-[#0B1120] border border-[#24324d] shadow-xs"
                 >
                   {t}
                 </span>
@@ -143,7 +143,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
       </div>
 
       {/* Summary */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
         <motion.div
           animate={
             isFlooded
@@ -151,12 +151,12 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
               : { rotate: 0, x: 0, y: 0, scale: 1 }
           }
           transition={{ type: 'spring', stiffness: 160, damping: 15 }}
-          className="p-4 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
+          className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
-          <span className="text-sm font-bold text-[#E2E8F0] block">
+          <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
             Clean Architecture
           </span>
-          <p className="text-sm text-[#94A3B8] mt-1 leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
             Organized code structure with separated dependencies and high modularity.
           </p>
         </motion.div>
@@ -168,12 +168,12 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
               : { rotate: 0, x: 0, y: 0, scale: 1 }
           }
           transition={{ type: 'spring', stiffness: 160, damping: 15 }}
-          className="p-4 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
+          className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
-          <span className="text-sm font-bold text-[#E2E8F0] block">
+          <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
             Type-Safe Contract
           </span>
-          <p className="text-sm text-[#94A3B8] mt-1 leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
             Full type safety from database schema to client interactions.
           </p>
         </motion.div>
@@ -185,12 +185,12 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
               : { rotate: 0, x: 0, y: 0, scale: 1 }
           }
           transition={{ type: 'spring', stiffness: 160, damping: 15 }}
-          className="p-4 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
+          className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
-          <span className="text-sm font-bold text-[#E2E8F0] block">
+          <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
             Linux Workflows
           </span>
-          <p className="text-sm text-[#94A3B8] mt-1 leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
             Declarative NixOS configuration, Docker containerization, and terminal efficiency.
           </p>
         </motion.div>

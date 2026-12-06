@@ -81,7 +81,7 @@ export const EditorialProfile: React.FC = () => {
     <section
       id="about"
       ref={sectionRef}
-      className="relative pt-24 pb-32 sm:pt-28 sm:pb-44 overflow-hidden select-none"
+      className="relative pt-16 pb-20 sm:pt-20 sm:pb-20 overflow-hidden select-none"
     >
       <motion.div
         variants={containerVariants}
@@ -93,23 +93,20 @@ export const EditorialProfile: React.FC = () => {
       >
         <motion.div
           variants={headerRevealVariants}
-          className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 sm:pb-14 border-b border-[#24324d]"
+          className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 sm:pb-8 border-b border-[#24324d]"
         >
           <div className="max-w-2xl">
             <span className="text-sm font-mono font-bold uppercase tracking-[0.25em] text-[#CBD5E1] block mb-2">
               A Little About Me
             </span>
-            <h2 className="text-4xl sm:text-6xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
+            <h2 className="text-3xl sm:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
               Fullstack &amp; AI Engineer • Cyber Security
             </h2>
           </div>
 
-          <p className="max-w-xs text-sm text-[#94A3B8] leading-relaxed">
-            I like systems that are simple to understand, safe to run, and pleasant to use.
-          </p>
         </motion.div>
 
-        <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           <motion.div
             variants={perspectiveCardVariants}
             style={{ y: scrollParallaxLeft }}

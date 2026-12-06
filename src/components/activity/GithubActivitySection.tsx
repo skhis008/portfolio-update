@@ -29,7 +29,7 @@ export const GithubActivitySection: React.FC = () => {
   };
 
   return (
-    <section id="activity" ref={sectionRef} className="relative -mt-2 pt-28 pb-24 sm:pt-36 sm:pb-32 overflow-hidden select-none z-20">
+    <section id="activity" ref={sectionRef} className="relative -mt-1 pt-16 pb-16 sm:pt-20 sm:pb-20 overflow-hidden select-none z-20">
       <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8">
         {/* section header */}
         <motion.div
@@ -37,18 +37,18 @@ export const GithubActivitySection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ type: 'spring', stiffness: 150, damping: 28 }}
-          className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 sm:pb-14 border-b border-[#E2E8F0]/15"
+          className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 sm:pb-8 border-b border-[#E2E8F0]/15"
         >
           <div className="max-w-2xl">
             <span className="text-sm font-mono font-bold uppercase tracking-[0.25em] text-[#38BDF8] block mb-2">
               GITHUB ACTIVITY
             </span>
-            <h2 className="text-4xl sm:text-6xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
+            <h2 className="text-3xl sm:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
               Contributions &amp; Coding Activity
             </h2>
           </div>
 
-          <p className="max-w-md text-sm sm:text-base font-medium text-[#CBD5E1] leading-relaxed">
+          <p className="max-w-md text-sm font-medium text-[#CBD5E1] leading-relaxed">
             A living log of what I have been building, fixing, and learning on GitHub.
           </p>
         </motion.div>
@@ -59,10 +59,10 @@ export const GithubActivitySection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ type: 'spring', stiffness: 140, damping: 22, delay: 0.1 }}
-          className="mt-8 rounded-[24px] border border-[#24324D] bg-[#0F1A2A]/90 p-4 shadow-[0_24px_70px_rgba(0,0,0,0.28)] sm:mt-12 sm:rounded-[32px] sm:p-9"
+          className="mt-6 rounded-[24px] border border-[#24324D] bg-[#0F1A2A]/90 p-4 shadow-[0_24px_70px_rgba(0,0,0,0.28)] sm:mt-8 sm:rounded-[28px] sm:p-6"
         >
           {/* control bar with clean username and year pills */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 pb-4 sm:pb-6 border-b border-[#1E3A5F]">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 pb-3 sm:pb-4 border-b border-[#1E3A5F]">
             <div className="flex items-center justify-between sm:justify-start gap-2 sm:gap-2.5 w-full sm:w-auto">
               <a
                 href={githubUrl}
@@ -102,7 +102,7 @@ export const GithubActivitySection: React.FC = () => {
           </div>
 
           {/* error state or heatmap grid */}
-          <div className="py-4 sm:py-6">
+          <div className="py-3 sm:py-4">
             {error ? (
               <div className="p-6 rounded-2xl bg-[#131C2E] border border-[#1E3050] text-center">
                 <p className="text-base text-[#38BDF8] font-medium">
@@ -126,13 +126,13 @@ export const GithubActivitySection: React.FC = () => {
           </div>
 
           {/* metrics summary sub-cards */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 pt-4 sm:pt-6 border-t border-[#1E3A5F]">
-            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-3 sm:rounded-2xl sm:p-4">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 pt-3 sm:pt-4 border-t border-[#1E3A5F]">
+            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <GitCommit className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#94A3B8]" />
                 <span>TOTAL CONTRIBUTIONS</span>
               </div>
-              <div className="text-xl sm:text-2xl font-black text-[#E2E8F0] mt-1.5 sm:mt-2">
+              <div className="text-lg sm:text-xl font-black text-[#E2E8F0] mt-1 sm:mt-1.5">
                 {stats.totalContributions.toLocaleString('en-US')}
               </div>
               <span className="text-xs sm:text-sm text-[#94A3B8] font-mono mt-0.5 block truncate">
@@ -140,7 +140,7 @@ export const GithubActivitySection: React.FC = () => {
               </span>
             </div>
 
-            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-3 sm:rounded-2xl sm:p-4">
+            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#7DD3FC]" />
                 <span>BEST DAY</span>
@@ -153,12 +153,12 @@ export const GithubActivitySection: React.FC = () => {
               </span>
             </div>
 
-            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-3 sm:rounded-2xl sm:p-4">
+            <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#7DD3FC]" />
                 <span>PRODUCTIVE DAYS</span>
               </div>
-              <div className="text-xl sm:text-2xl font-black text-[#E2E8F0] mt-1.5 sm:mt-2">
+              <div className="text-lg sm:text-xl font-black text-[#E2E8F0] mt-1 sm:mt-1.5">
                 {stats.activeDaysCount} Days
               </div>
               <span className="text-xs sm:text-sm text-[#94A3B8] font-mono mt-0.5 block truncate">
@@ -170,7 +170,7 @@ export const GithubActivitySection: React.FC = () => {
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-xl border border-[#7DD3FC]/70 bg-[#38BDF8] p-3 text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:rounded-2xl sm:p-4"
+              className="group flex flex-col justify-between rounded-xl border border-[#7DD3FC]/70 bg-[#38BDF8] p-2.5 text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:rounded-2xl sm:p-3"
             >
               <div className="flex items-center justify-between text-xs sm:text-sm font-mono font-bold text-[#0B1120]/70">
                 <span>GITHUB PROFILE</span>

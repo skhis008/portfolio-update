@@ -110,7 +110,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
           onSelectLayer(layerId);
         }
       }}
-      className={`p-6 sm:p-7 rounded-[28px] border-2 transition-all duration-300 relative flex flex-col justify-between ${
+      className={`p-4 sm:p-5 rounded-[24px] border-2 transition-all duration-300 relative flex flex-col justify-between ${
         !isLayerActiveInDomain
           ? 'bg-[#18253D]/70 border-dashed border-[#94A3B8] opacity-35 grayscale pointer-events-none cursor-not-allowed select-none shadow-none'
           : isLayerSelected
@@ -120,10 +120,10 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
     >
       <div>
         {/* layer header */}
-        <div className="flex items-center justify-between gap-2 pb-3 border-b-2 border-[#E2E8F0]/10">
+        <div className="flex items-center justify-between gap-2 pb-2 border-b-2 border-[#E2E8F0]/10">
           <div className="flex items-center gap-2">
             <span
-              className={`px-2.5 py-1 rounded-xl text-sm font-mono font-black border ${
+              className={`px-2 py-0.5 rounded-lg text-xs font-mono font-black border ${
                 isLayerActiveInDomain
                   ? 'bg-[#7DD3FC] text-[#0B1120] border-[#E2E8F0] shadow-[2px_2px_0px_#0B1120]'
                   : 'bg-[#CBD5E1] text-[#94A3B8] border-[#CBD5E1]'
@@ -132,7 +132,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
               {stepNumber}
             </span>
             <span
-              className={`text-sm font-mono font-bold uppercase tracking-wider ${
+              className={`text-xs font-mono font-bold uppercase tracking-wider ${
                 isLayerActiveInDomain ? 'text-[#94A3B8]' : 'text-[#94A3B8]'
               }`}
             >
@@ -141,7 +141,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
           </div>
 
           <div
-            className={`text-xs font-mono font-bold px-2 py-0.5 rounded-lg border ${
+            className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-lg border ${
               !isLayerActiveInDomain
                 ? 'bg-[#CBD5E1] text-[#94A3B8] border-[#CBD5E1]'
                 : isLayerSelected
@@ -158,16 +158,16 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
         </div>
 
         {/* layer description */}
-        <div className="mt-3.5 space-y-1">
+        <div className="mt-2.5 space-y-1">
           <h3
-            className={`text-xl sm:text-2xl font-black tracking-tight ${
+            className={`text-lg sm:text-xl font-black tracking-tight ${
               isLayerActiveInDomain ? 'text-[#E2E8F0]' : 'text-[#94A3B8]'
             }`}
           >
             {title}
           </h3>
           <p
-            className={`text-sm font-medium leading-relaxed ${
+            className={`text-xs sm:text-sm font-medium leading-relaxed ${
               isLayerActiveInDomain ? 'text-[#CBD5E1]' : 'text-[#94A3B8]'
             }`}
           >
@@ -176,7 +176,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
         </div>
 
         {/* tools list */}
-        <div className="mt-5 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5">
           {techItems.map((tech) => {
             const Icon = iconMap[tech.iconKey];
             const isToolActive =
@@ -202,7 +202,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
                     inspectorEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                   }
                 }}
-                className={`group flex items-center gap-2 px-3 py-2 rounded-xl border-2 transition-all duration-200 ${
+                className={`group flex items-center gap-1.5 px-2 py-1.5 rounded-lg border-2 transition-all duration-200 ${
                   !isLayerActiveInDomain || !isToolActive
                     ? 'bg-[#18253D] border-[#CBD5E1] text-[#94A3B8] opacity-50 cursor-not-allowed shadow-none'
                     : isToolSelected
@@ -211,11 +211,11 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
                 }`}
               >
                 <div
-                  className="w-5 h-5 rounded-md flex items-center justify-center transition-transform group-hover:scale-110"
+                  className="w-4 h-4 rounded-md flex items-center justify-center transition-transform group-hover:scale-110"
                   style={{ color: isToolActive && isLayerActiveInDomain ? tech.color : '#94A3B8' }}
                 >
                   {Icon ? (
-                    <Icon size={16} color={isToolActive && isLayerActiveInDomain ? tech.color : '#94A3B8'} />
+                    <Icon size={14} color={isToolActive && isLayerActiveInDomain ? tech.color : '#94A3B8'} />
                   ) : (
                     <span className="text-xs font-bold font-mono">
                       {tech.name.slice(0, 2)}
@@ -225,7 +225,7 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
 
                 <div className="text-left">
                   <div
-                    className={`text-sm font-bold leading-tight ${
+                    className={`text-xs font-bold leading-tight ${
                       isToolActive && isLayerActiveInDomain ? 'text-[#E2E8F0]' : 'text-[#94A3B8]'
                     }`}
                   >
@@ -248,13 +248,13 @@ export const PipelineNodeLayer: React.FC<PipelineNodeLayerProps> = ({
       </div>
 
       {/* layer inspection trigger */}
-      <div className="mt-6 pt-3 border-t border-[#E2E8F0]/10 flex items-center justify-between text-sm font-mono text-[#94A3B8]">
+      <div className="mt-4 pt-2 border-t border-[#E2E8F0]/10 flex items-center justify-between text-xs font-mono text-[#94A3B8]">
         <span>{techItems.length} Tools</span>
         {isLayerActiveInDomain ? (
           <button
             type="button"
             onClick={handleInspectClick}
-            className="px-3 py-1 rounded-lg bg-[#1E3050] hover:bg-[#1E3A5F] text-[#E2E8F0] font-bold border border-[#E2E8F0] transition-colors cursor-pointer flex items-center gap-1"
+            className="px-2 py-0.5 rounded-lg bg-[#1E3050] hover:bg-[#1E3A5F] text-[#E2E8F0] font-bold border border-[#E2E8F0] transition-colors cursor-pointer flex items-center gap-1 text-xs"
           >
             <span>Detail Layer</span>
             <span>&rarr;</span>

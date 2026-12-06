@@ -55,7 +55,7 @@ export const GithubHeatmapGrid: React.FC<GithubHeatmapGridProps> = ({ contributi
 
   if (loading) {
     return (
-      <div className="w-full overflow-x-auto py-8">
+      <div className="w-full overflow-x-auto py-4">
         <div className="min-w-[750px] flex flex-col gap-2.5 animate-pulse">
           <div className="h-4 w-40 bg-[#1E3050] rounded-md mb-2" />
           <div className="grid grid-flow-col grid-rows-7 gap-1.5">
@@ -115,7 +115,7 @@ export const GithubHeatmapGrid: React.FC<GithubHeatmapGridProps> = ({ contributi
   };
 
   return (
-    <div ref={containerRef} className="relative w-full rounded-2xl border border-[#1E3050] bg-[#0B1120]/75 p-3.5 shadow-[0_20px_60px_rgba(0,0,0,0.28)] sm:p-6">
+    <div ref={containerRef} className="relative w-full rounded-2xl border border-[#1E3050] bg-[#0B1120]/75 p-3 shadow-[0_20px_60px_rgba(0,0,0,0.28)] sm:p-4">
       <AnimatePresence>
         {hoveredCell && (
           <motion.div
@@ -189,7 +189,7 @@ export const GithubHeatmapGrid: React.FC<GithubHeatmapGridProps> = ({ contributi
       </div>
 
       {/* footer */}
-      <div className="mt-3.5 sm:mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm text-[#94A3B8] font-mono pt-3 border-t border-[#1E3A5F]">
+      <div className="mt-2.5 sm:mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm text-[#94A3B8] font-mono pt-3 border-t border-[#1E3A5F]">
         <span className="text-xs sm:text-sm text-[#38BDF8] font-medium">
           Automatically synced with GitHub history
         </span>

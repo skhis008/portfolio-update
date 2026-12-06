@@ -55,24 +55,24 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
   return (
     <section id="stack" className="relative z-20 -mt-1 w-full select-none">
       {/* content wrapper */}
-      <div className="relative z-10 pt-28 pb-24 max-w-7xl mx-auto px-6 sm:px-12">
+      <div className="relative z-10 pt-16 pb-16 max-w-7xl mx-auto px-6 sm:px-12">
         {/* header */}
-        <div className="space-y-4 pb-8 border-b-2 border-[#E2E8F0]/15">
+        <div className="space-y-3 pb-6 border-b-2 border-[#E2E8F0]/15">
           <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-[#7DD3FC] text-[#0B1120] text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] w-fit">
             <span>TECH STACK</span>
           </div>
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div>
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
                 Tools I Work With
               </h2>
-              <p className="text-base sm:text-lg font-medium text-[#CBD5E1] mt-2 max-w-2xl leading-relaxed">
+              <p className="text-sm sm:text-base font-medium text-[#CBD5E1] mt-1.5 max-w-2xl leading-relaxed">
                 These are the tools I reach for most often when I am building web apps, APIs, and AI features.
               </p>
             </div>
 
-            <div className="flex items-center gap-2 px-4 py-2 rounded-2xl bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] shrink-0 self-start lg:self-auto">
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] shrink-0 self-start lg:self-auto">
               <Layers className="w-4 h-4 text-[#94A3B8]" />
               <span className="text-sm font-mono font-bold text-[#E2E8F0]">
                 {techStackData.length} Tools & Frameworks
@@ -82,7 +82,7 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
         </div>
 
         {/* category filter selector */}
-        <div className="mt-8">
+        <div className="mt-5">
           <PipelineFlowPresets
             activeDomain={activeDomain}
             onSelectDomain={handleSelectDomain}
@@ -90,7 +90,7 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
         </div>
 
         {/* architecture layer cards */}
-        <div className="mt-8 sm:mt-10 space-y-3 sm:space-y-4">
+        <div className="mt-5 sm:mt-6 space-y-2">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-sm sm:text-sm font-mono font-bold text-[#94A3B8] uppercase tracking-wider pb-1 sm:pb-0">
             <span>How the Pieces Fit Together</span>
             <span className="text-xs sm:text-sm text-[#94A3B8]">
@@ -99,7 +99,7 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
             {/* client layer */}
             <PipelineNodeLayer
               layerId="client"
@@ -163,7 +163,7 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
         </div>
 
         {/* inspector deep dive panel */}
-        <div className="mt-10">
+        <div className="mt-6">
           <PipelineInspector
             selectedTech={selectedTech}
             selectedLayer={selectedLayer}
