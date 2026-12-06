@@ -325,7 +325,7 @@ export const projectsData: Project[] = [
     subtitle: 'A fast, media-focused web interface built with SvelteKit',
     category: 'fullstack',
     summary: 'A streaming-inspired web app built with SvelteKit to explore snappy navigation, clean component structure, and responsive layouts.',
-    description: 'I used this project to push my SvelteKit skills further—combining file-based routing, reusable media cards, and smooth layout transitions while keeping the code readable. Most of the focus went into UI responsiveness and state organization.',
+    description: 'I used this project to push my SvelteKit skills further combining file-based routing, reusable media cards, and smooth layout transitions while keeping the code readable. Most of the focus went into UI responsiveness and state organization.',
     architecture: [
       'File-based routing and layouts powered by SvelteKit',
       'Modular UI components for media grids and navigation',
