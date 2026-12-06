@@ -18,7 +18,7 @@ export const profileData: ProfileData = {
   contact: {
     email: 'aliffahrioctavianto@gmail.com',
     github: 'https://github.com/skhis008',
-    linkedin: 'https://id.linkedin.com/in/alif-fahri-octavianto-92a7282a7',
+    linkedin: 'https://www.linkedin.com/in/alif-fahri-octavianto-bb25a1432',
     location: 'Kendal, Indonesia'
   }
 };
