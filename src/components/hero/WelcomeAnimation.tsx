@@ -54,7 +54,7 @@ export const WelcomeAnimation = ({ onComplete }: WelcomeAnimationProps) => {
             Alif Fahri Octavianto
           </h1>
           <p className="mt-3 text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#8EAEC9] sm:text-sm">
-            Fullstack AI &amp; Cyber Security
+            Fullstack &amp; AI Engineer • Cyber Security
           </p>
 
           <div className="mt-9 w-full max-w-sm">

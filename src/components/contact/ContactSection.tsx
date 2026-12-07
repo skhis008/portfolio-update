@@ -299,12 +299,11 @@ export const ContactSection: React.FC = () => {
         >
           <div className="flex flex-col items-center gap-1 text-center text-[#E2E8F0] sm:flex-row sm:gap-2 sm:text-left">
             <div className="flex items-center justify-center gap-1.5">
-              <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#7DD3FC] sm:h-4 sm:w-4" />
               <span>&copy; {new Date().getFullYear()} {profileData.name}</span>
               <span className="hidden text-[#64748B] sm:inline">•</span>
             </div>
             <span className="text-xs font-normal text-[#94A3B8] sm:text-sm sm:font-bold">
-              Fullstack AI &amp; Cyber Security
+              Fullstack &amp; AI Engineer • Cyber Security
             </span>
           </div>
 
