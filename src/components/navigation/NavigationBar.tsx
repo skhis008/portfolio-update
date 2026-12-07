@@ -256,15 +256,24 @@ export const NavigationBar: React.FC = () => {
   }, []);
 
   const handleNavClick = (id: string) => {
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
+
     isManualClickRef.current = true;
     setActiveSection(id);
-    scrollToSection(id);
     setMobileMenuOpen(false);
+
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        scrollToSection(id);
+      });
+    });
 
     if (manualClickTimerRef.current) clearTimeout(manualClickTimerRef.current);
     manualClickTimerRef.current = setTimeout(() => {
       isManualClickRef.current = false;
-    }, 700);
+    }, 900);
   };
 
   const currentTheme = sectionThemes[activeSection] || sectionThemes.hero;
