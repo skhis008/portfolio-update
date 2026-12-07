@@ -97,7 +97,7 @@ export const EditorialProfile: React.FC = () => {
         >
           <div className="max-w-2xl">
             <span className="text-sm font-mono font-bold uppercase tracking-[0.25em] text-[#CBD5E1] block mb-2">
-              A Little About Me
+              About Me
             </span>
             <h2 className="text-3xl sm:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
               Fullstack &amp; AI Engineer • Cyber Security
