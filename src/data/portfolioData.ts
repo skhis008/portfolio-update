@@ -52,7 +52,7 @@ export const techStackData: TechItem[] = [
     color: '#00DC82',
     roleTag: 'Vue Framework',
     usageContext: 'Vue applications with file-based routing and predictable rendering workflows.',
-    projectLinks: []
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'SvelteKit',
@@ -72,7 +72,7 @@ export const techStackData: TechItem[] = [
     color: '#4FC08D',
     roleTag: 'Frontend Framework',
     usageContext: 'Component-driven interfaces and interactive dashboards.',
-    projectLinks: []
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'React',
@@ -92,7 +92,7 @@ export const techStackData: TechItem[] = [
     color: '#3178C6',
     roleTag: 'Type Contracts',
     usageContext: 'End-to-end type safety to catch bugs early before they hit runtime.',
-    projectLinks: ['sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
   },
   {
     name: 'Tailwind CSS',
@@ -102,7 +102,7 @@ export const techStackData: TechItem[] = [
     color: '#38BDF8',
     roleTag: 'Design Tokens',
     usageContext: 'Rapid UI styling, consistent spacing tokens, and responsive layouts.',
-    projectLinks: ['sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
   },
   {
     name: 'Go',
@@ -112,7 +112,7 @@ export const techStackData: TechItem[] = [
     color: '#00ADD8',
     roleTag: 'Backend Language',
     usageContext: 'My go-to language for REST APIs, CRUD backends, and fast concurrent services.',
-    projectLinks: ['resto-ai-backend', 'jasa-website-kendal']
+    projectLinks: ['smartresto-ai', 'jasa-website-kendal']
   },
   {
     name: 'Rust',
@@ -142,7 +142,7 @@ export const techStackData: TechItem[] = [
     color: '#008ECF',
     roleTag: 'Go Web Framework',
     usageContext: 'Lightweight routing, middleware, and JSON handlers for Go APIs.',
-    projectLinks: ['resto-ai-backend']
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'Laravel',
@@ -162,7 +162,7 @@ export const techStackData: TechItem[] = [
     color: '#FBF0DF',
     roleTag: 'JS Runtime',
     usageContext: 'Fast package management, scripting, and running TypeScript tooling without extra setup.',
-    projectLinks: []
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'PostgreSQL',
@@ -172,7 +172,7 @@ export const techStackData: TechItem[] = [
     color: '#4169E1',
     roleTag: 'Relational Core',
     usageContext: 'Primary relational database for structured schemas, indexing, and reliable transactions.',
-    projectLinks: ['fastapi-ai-service']
+    projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
     name: 'MySQL',
@@ -212,7 +212,7 @@ export const techStackData: TechItem[] = [
     color: '#3FCF8E',
     roleTag: 'Cloud Postgres',
     usageContext: 'Managed Postgres and auth when I want to ship a prototype fast.',
-    projectLinks: []
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'Linux',
@@ -222,7 +222,7 @@ export const techStackData: TechItem[] = [
     color: '#FCC624',
     roleTag: 'System OS',
     usageContext: 'My daily driver for coding, shell scripting, and managing deployment servers.',
-    projectLinks: ['resto-ai-backend', 'fastapi-ai-service']
+    projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
     name: 'Docker',
@@ -232,7 +232,7 @@ export const techStackData: TechItem[] = [
     color: '#2496ED',
     roleTag: 'Containerization',
     usageContext: 'Packaging backend services into containers so they run the same everywhere.',
-    projectLinks: ['fastapi-ai-service']
+    projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
     name: 'Git',
@@ -242,7 +242,7 @@ export const techStackData: TechItem[] = [
     color: '#F05032',
     roleTag: 'Version Control',
     usageContext: 'Version history, feature branching, and keeping project iterations organized.',
-    projectLinks: ['resto-ai-backend', 'fastapi-ai-service', 'sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'fastapi-ai-service', 'sveltekit-streaming']
   },
   {
     name: 'Vercel',
@@ -252,40 +252,41 @@ export const techStackData: TechItem[] = [
     color: '#E2E8F0',
     roleTag: 'Edge Deployment',
     usageContext: 'Zero-config frontend hosting with instant preview builds on every push.',
-    projectLinks: ['sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
   }
 ];
 
 export const projectsData: Project[] = [
   {
-    id: 'resto-ai-backend',
-    title: 'Resto AI Backend',
-    subtitle: 'A Go backend for AI-assisted restaurant workflows',
+    id: 'smartresto-ai',
+    title: 'SmartResto AI',
+    subtitle: 'Full-stack QR self-order & AI-assisted restaurant management system',
     category: 'fullstack',
-    summary: 'A Go backend built to handle restaurant operations alongside AI features without letting the codebase turn into spaghetti.',
-    description: 'This started as an experiment: how do you plug AI into a restaurant management API while keeping the core business logic clean? I separated the standard restaurant workflows menus, tables, and orders from the AI recommendation layer so the service stays predictable and easy to extend.',
+    summary: 'An end-to-end restaurant ordering and kitchen/cashier platform built with Go (Gin), Nuxt 4, PostgreSQL, and Google Gemini AI.',
+    description: 'Customers scan table QR codes or place takeaway orders, track kitchen progress live, and chat with a grounded AI waiter for menu recommendations and real-time cart upsells. On the operations side, staff use role-based dashboards (Admin, Cashier, Kitchen) with an AI menu copywriter and downloadable table QR codes.',
     architecture: [
-      'RESTful Go service with modular route handlers',
-      'Core restaurant logic decoupled from the AI integration layer',
-      'Environment-based config for API keys and external endpoints',
-      'Clean domain boundaries designed for incremental feature updates'
+      'RESTful Go (Gin + GORM) backend with JWT & role-based access control (Admin, Cashier, Kitchen)',
+      'Nuxt 4 (Vue 3, TypeScript, Tailwind CSS v4) frontend with live order tracking and QR code scanning',
+      'Google GenAI SDK integration with multi-model fallback, prompt sanitization, and local graceful fallback',
+      'PostgreSQL (Supabase) persistence with Swagger API documentation and multi-stage Docker setup'
     ],
-    stack: ['Go', 'Gin', 'REST API', 'AI Integration', 'Backend Architecture'],
+    stack: ['Go', 'Gin', 'Nuxt.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Gemini AI', 'Docker'],
     highlights: [
-      'Built in Go for fast, predictable API responses',
-      'Integrated AI-assisted menu and workflow features',
-      'Kept domain logic isolated from external AI dependencies'
+      'QR code table & takeaway self-ordering with live status tracking',
+      'Grounded AI menu assistant, automated cart upselling, and AI copywriter for staff',
+      'Resilient multi-model Gemini fallback so customer flows stay responsive under API spikes'
     ],
-    challenges: 'The tricky part was preventing AI logic from leaking into every handler. Keeping it behind a dedicated service boundary made the codebase much easier to maintain.',
-    role: 'Backend & AI Engineer',
-    githubUrl: 'https://github.com/skhis008/backend-web-resto-with-ai',
+    challenges: 'Keeping AI recommendations strictly grounded in live database inventory while preventing API rate limits or transient 503 spikes from interrupting customer checkout.',
+    role: 'Full-Stack & AI Engineer',
+    githubUrl: 'https://github.com/skhis008/web-resto-with-ai',
+    demoUrl: 'https://smartresto-ai.vercel.app',
     imageUrl: '',
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Language', value: 'Go Service' },
-      { label: 'Focus', value: 'AI + Resto API' },
-      { label: 'Source', value: 'Public Repo' }
+      { label: 'Stack', value: 'Go + Nuxt 4' },
+      { label: 'AI Engine', value: 'Gemini SDK' },
+      { label: 'Status', value: 'Live Demo' }
     ]
   },
   {
