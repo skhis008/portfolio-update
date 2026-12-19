@@ -224,7 +224,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
               Things I've Built
             </h2>
             <p className="mt-2 max-w-xl text-sm font-medium leading-relaxed text-[#CBD5E1] sm:text-base">
-              A few projects where I explored backend systems, AI, and interfaces—and tried to make the details hold up.
+              A few projects where I explored backend systems, AI, and interfaces and tried to make the details hold up.
             </p>
           </div>
 
