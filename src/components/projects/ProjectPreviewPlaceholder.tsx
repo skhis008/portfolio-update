@@ -18,15 +18,15 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
 
   return (
     <div
-      className={`relative w-full flex flex-col overflow-hidden rounded-[24px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[6px_6px_0px_#0B1120] group/preview ${className}`}
+      className={`relative w-full flex flex-col overflow-hidden rounded-[20px] sm:rounded-[24px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[6px_6px_0px_#0B1120] group/preview ${className}`}
     >
       {/* browser navigation bar */}
-      <div className="flex items-center justify-between px-4 py-2 bg-[#1E3050] border-b-2 border-[#E2E8F0] shrink-0">
-        <div className="flex items-center gap-2">
-          <span className="w-3 h-3 rounded-full bg-[#38BDF8] border border-[#E2E8F0]" />
-          <span className="w-3 h-3 rounded-full bg-[#7DD3FC] border border-[#E2E8F0]" />
-          <span className="w-3 h-3 rounded-full bg-[#38BDF8] border border-[#E2E8F0]" />
-          <div className="ml-2 px-3 py-0.5 rounded-md bg-[#131C2E] border border-[#E2E8F0]/50 text-sm font-mono font-bold text-[#E2E8F0] truncate max-w-[160px] sm:max-w-[240px]">
+      <div className="flex items-center justify-between px-3 sm:px-4 py-1.5 sm:py-2 bg-[#1E3050] border-b-2 border-[#E2E8F0] shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#38BDF8] border border-[#E2E8F0]" />
+          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#7DD3FC] border border-[#E2E8F0]" />
+          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#38BDF8] border border-[#E2E8F0]" />
+          <div className="ml-1.5 sm:ml-2 px-2.5 sm:px-3 py-0.5 rounded-md bg-[#131C2E] border border-[#E2E8F0]/50 text-xs sm:text-sm font-mono font-bold text-[#E2E8F0] truncate max-w-[140px] sm:max-w-[240px]">
             {project.demoUrl
               ? project.demoUrl.replace(/^https?:\/\//, '')
               : isMobile
@@ -35,7 +35,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
           </div>
         </div>
 
-        <div className="flex items-center gap-1.5 text-xs font-mono font-black px-2.5 py-0.5 rounded-md bg-[#7DD3FC] text-[#0B1120] border border-[#E2E8F0]">
+        <div className="flex items-center gap-1.5 text-[10px] sm:text-xs font-mono font-black px-2 sm:px-2.5 py-0.5 rounded-md bg-[#7DD3FC] text-[#0B1120] border border-[#E2E8F0]">
           {isMobile ? <Smartphone className="w-3 h-3" /> : <Globe className="w-3 h-3" />}
           <span>
             {isMobile
@@ -46,7 +46,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
       </div>
 
       {/* content viewport */}
-      <div className="relative w-full flex-1 min-h-0 bg-[#E2E8F0] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] max-h-[220px] sm:max-h-[260px] lg:max-h-none lg:aspect-auto lg:flex-1 min-h-0 bg-[#E2E8F0] flex items-center justify-center overflow-hidden">
         {!imageError && project.imageUrl ? (
           <img
             src={project.imageUrl}
@@ -57,7 +57,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
             decoding="async"
             onError={() => setImageError(true)}
             className={`w-full h-full ${
-              project.imageFit === 'contain' || isMobile
+              project.imageFit === 'contain'
                 ? 'object-contain object-center p-3 sm:p-4'
                 : 'object-cover object-top'
             } transition-transform duration-500 group-hover/preview:scale-[1.02]`}
