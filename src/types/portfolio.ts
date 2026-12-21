@@ -4,7 +4,7 @@ export interface Project {
   id: string;
   title: string;
   subtitle: string;
-  category: 'fullstack' | 'mobile' | 'frontend';
+  category: 'fullstack' | 'mobile' | 'frontend' | 'backend';
   summary: string;
   description: string;
   architecture: string[];

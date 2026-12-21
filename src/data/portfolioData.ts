@@ -52,7 +52,7 @@ export const techStackData: TechItem[] = [
     color: '#00DC82',
     roleTag: 'Vue Framework',
     usageContext: 'Vue applications with file-based routing and predictable rendering workflows.',
-    projectLinks: ['smartresto-ai']
+    projectLinks: []
   },
   {
     name: 'SvelteKit',
@@ -72,7 +72,7 @@ export const techStackData: TechItem[] = [
     color: '#4FC08D',
     roleTag: 'Frontend Framework',
     usageContext: 'Component-driven interfaces and interactive dashboards.',
-    projectLinks: ['smartresto-ai']
+    projectLinks: []
   },
   {
     name: 'React',
@@ -92,7 +92,7 @@ export const techStackData: TechItem[] = [
     color: '#3178C6',
     roleTag: 'Type Contracts',
     usageContext: 'End-to-end type safety to catch bugs early before they hit runtime.',
-    projectLinks: ['smartresto-ai', 'sveltekit-streaming', 'doscom-university']
+    projectLinks: ['sveltekit-streaming', 'doscom-university']
   },
   {
     name: 'Tailwind CSS',
@@ -102,7 +102,7 @@ export const techStackData: TechItem[] = [
     color: '#38BDF8',
     roleTag: 'Design Tokens',
     usageContext: 'Rapid UI styling, consistent spacing tokens, and responsive layouts.',
-    projectLinks: ['smartresto-ai', 'sveltekit-streaming', 'doscom-university']
+    projectLinks: ['sveltekit-streaming', 'doscom-university']
   },
   {
     name: 'Go',
@@ -162,7 +162,7 @@ export const techStackData: TechItem[] = [
     color: '#FBF0DF',
     roleTag: 'JS Runtime',
     usageContext: 'Fast package management, scripting, and running TypeScript tooling without extra setup.',
-    projectLinks: ['smartresto-ai']
+    projectLinks: []
   },
   {
     name: 'PostgreSQL',
@@ -252,7 +252,7 @@ export const techStackData: TechItem[] = [
     color: '#E2E8F0',
     roleTag: 'Edge Deployment',
     usageContext: 'Zero-config frontend hosting with instant preview builds on every push.',
-    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
+    projectLinks: ['sveltekit-streaming']
   }
 ];
 
@@ -260,33 +260,33 @@ export const projectsData: Project[] = [
   {
     id: 'smartresto-ai',
     title: 'SmartResto AI',
-    subtitle: 'Full-stack QR self-order & AI-assisted restaurant management system',
-    category: 'fullstack',
-    summary: 'An end-to-end restaurant ordering and kitchen/cashier platform built with Go (Gin), Nuxt 4, PostgreSQL, and Google Gemini AI.',
-    description: 'Customers scan table QR codes or place takeaway orders, track kitchen progress live, and chat with a grounded AI waiter for menu recommendations and real-time cart upsells. On the operations side, staff use role-based dashboards (Admin, Cashier, Kitchen) with an AI menu copywriter and downloadable table QR codes.',
+    subtitle: 'Backend API & AI-assisted engine for a restaurant self-order system',
+    category: 'backend',
+    summary: 'A Go (Gin) backend service powering QR table ordering, role-based restaurant operations, PostgreSQL persistence, and grounded Google Gemini AI recommendations.',
+    description: 'I built the backend architecture for a restaurant ordering platform covering customer self-order flows, kitchen/cashier status tracking, and an AI waiter endpoint. The API handles JWT authentication, role-based access control (Admin, Cashier, Kitchen), and resilient Gemini AI calls with multi-model fallback.',
     architecture: [
-      'RESTful Go (Gin + GORM) backend with JWT & role-based access control (Admin, Cashier, Kitchen)',
-      'Nuxt 4 (Vue 3, TypeScript, Tailwind CSS v4) frontend with live order tracking and QR code scanning',
+      'RESTful Go (Gin + GORM) API with JWT auth & role-based access control (Admin, Cashier, Kitchen)',
+      'PostgreSQL (Supabase) persistence for menus, orders, and real-time status updates',
       'Google GenAI SDK integration with multi-model fallback, prompt sanitization, and local graceful fallback',
-      'PostgreSQL (Supabase) persistence with Swagger API documentation and multi-stage Docker setup'
+      'Swagger API documentation and multi-stage Docker setup for consistent deployment'
     ],
-    stack: ['Go', 'Gin', 'Nuxt.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Gemini AI', 'Docker'],
+    stack: ['Go', 'Gin', 'PostgreSQL', 'Supabase', 'Gemini AI', 'Docker'],
     highlights: [
-      'QR code table & takeaway self-ordering with live status tracking',
-      'Grounded AI menu assistant, automated cart upselling, and AI copywriter for staff',
-      'Resilient multi-model Gemini fallback so customer flows stay responsive under API spikes'
+      'Built REST endpoints for QR table/takeaway ordering and live order status tracking',
+      'Integrated grounded AI menu recommendations, cart upsell logic, and staff copywriter endpoints',
+      'Added multi-model Gemini fallback so API rate limits or transient 503 spikes do not break checkout'
     ],
     challenges: 'Keeping AI recommendations strictly grounded in live database inventory while preventing API rate limits or transient 503 spikes from interrupting customer checkout.',
-    role: 'Full-Stack & AI Engineer',
+    role: 'Backend & AI Engineer',
     githubUrl: 'https://github.com/skhis008/web-resto-with-ai',
     demoUrl: 'https://smartresto-ai.vercel.app',
-    imageUrl: '',
+    imageUrl: '/projects/websmartresto.png',
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Stack', value: 'Go + Nuxt 4' },
+      { label: 'Backend', value: 'Go + Gin' },
       { label: 'AI Engine', value: 'Gemini SDK' },
-      { label: 'Status', value: 'Live Demo' }
+      { label: 'Role', value: 'Backend API' }
     ]
   },
   {
@@ -343,7 +343,7 @@ export const projectsData: Project[] = [
     role: 'Frontend Engineer',
     githubUrl: 'https://github.com/skhis008/dummy-web-streaming-sveltekit',
     demoUrl: 'https://dummy-web-streaming-sveltekit.vercel.app/',
-    imageUrl: '',
+    imageUrl: '/projects/streaming.png',
     imageFit: 'cover',
     featured: true,
     metrics: [
@@ -373,7 +373,7 @@ export const projectsData: Project[] = [
     challenges: 'Fixing UI issues inside an existing team codebase without introducing regressions or breaking responsive layouts.',
     role: 'Frontend Developer Contributor',
     demoUrl: 'https://d-kelas.doscom.org',
-    imageUrl: '/projects/doscom-university.webp',
+    imageUrl: '/projects/webdu.png',
     imageFit: 'cover',
     featured: false,
     metrics: [
