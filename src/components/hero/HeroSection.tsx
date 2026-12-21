@@ -33,8 +33,8 @@ export const HeroSection: React.FC = () => {
             </TactileButton>
 
             <a
-              href="/cv.pdf"
-              download="cv.pdf"
+              href="/projects/CV_Alif_Fahri_Octavianto_Public.pdf"
+              download="CV_Alif_Fahri_Octavianto.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#18253D] hover:bg-[#18253D] text-[#E2E8F0] border border-[#24324d] hover:border-[#24324d]/60 font-medium text-sm sm:text-base transition-all select-none cursor-pointer hover:-translate-y-0.5"
