@@ -18,7 +18,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
 
   return (
     <div
-      className={`relative w-full flex flex-col overflow-hidden rounded-[20px] sm:rounded-[24px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[6px_6px_0px_#0B1120] group/preview ${className}`}
+      className={`relative w-full h-[180px] sm:h-[220px] lg:h-full flex flex-col overflow-hidden rounded-[20px] sm:rounded-[24px] bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[6px_6px_0px_#0B1120] group/preview ${className}`}
     >
       {/* browser navigation bar */}
       <div className="flex items-center justify-between px-3 sm:px-4 py-1.5 sm:py-2 bg-[#1E3050] border-b-2 border-[#E2E8F0] shrink-0">
@@ -46,7 +46,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
       </div>
 
       {/* content viewport */}
-      <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] max-h-[220px] sm:max-h-[260px] lg:max-h-none lg:aspect-auto lg:flex-1 min-h-0 bg-[#E2E8F0] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full flex-1 min-h-0 bg-[#E2E8F0] flex items-center justify-center overflow-hidden">
         {!imageError && project.imageUrl ? (
           <img
             src={project.imageUrl}
@@ -56,11 +56,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
             loading="lazy"
             decoding="async"
             onError={() => setImageError(true)}
-            className={`w-full h-full ${
-              project.imageFit === 'contain'
-                ? 'object-contain object-center p-3 sm:p-4'
-                : 'object-cover object-top'
-            } transition-transform duration-500 group-hover/preview:scale-[1.02]`}
+            className="w-full h-full object-cover object-top transition-transform duration-500 group-hover/preview:scale-[1.02]"
           />
         ) : (
           // fallback placeholder
