@@ -42,7 +42,7 @@ export const techStackData: TechItem[] = [
     color: '#E2E8F0',
     roleTag: 'React Framework',
     usageContext: 'Fullstack React apps with structured routing, SSR, and clean project conventions.',
-    projectLinks: []
+    projectLinks: ['doscom-university']
   },
   {
     name: 'Nuxt.js',
@@ -82,7 +82,7 @@ export const techStackData: TechItem[] = [
     color: '#61DAFB',
     roleTag: 'Component UI',
     usageContext: 'Reusable UI components, state management, and client-side web apps.',
-    projectLinks: []
+    projectLinks: ['doscom-university']
   },
   {
     name: 'TypeScript',
@@ -92,7 +92,7 @@ export const techStackData: TechItem[] = [
     color: '#3178C6',
     roleTag: 'Type Contracts',
     usageContext: 'End-to-end type safety to catch bugs early before they hit runtime.',
-    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'sveltekit-streaming', 'doscom-university']
   },
   {
     name: 'Tailwind CSS',
@@ -102,7 +102,7 @@ export const techStackData: TechItem[] = [
     color: '#38BDF8',
     roleTag: 'Design Tokens',
     usageContext: 'Rapid UI styling, consistent spacing tokens, and responsive layouts.',
-    projectLinks: ['smartresto-ai', 'sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'sveltekit-streaming', 'doscom-university']
   },
   {
     name: 'Go',
@@ -112,7 +112,7 @@ export const techStackData: TechItem[] = [
     color: '#00ADD8',
     roleTag: 'Backend Language',
     usageContext: 'My go-to language for REST APIs, CRUD backends, and fast concurrent services.',
-    projectLinks: ['smartresto-ai', 'jasa-website-kendal']
+    projectLinks: ['smartresto-ai']
   },
   {
     name: 'Rust',
@@ -242,7 +242,7 @@ export const techStackData: TechItem[] = [
     color: '#F05032',
     roleTag: 'Version Control',
     usageContext: 'Version history, feature branching, and keeping project iterations organized.',
-    projectLinks: ['smartresto-ai', 'fastapi-ai-service', 'sveltekit-streaming']
+    projectLinks: ['smartresto-ai', 'fastapi-ai-service', 'sveltekit-streaming', 'doscom-university']
   },
   {
     name: 'Vercel',
@@ -342,6 +342,7 @@ export const projectsData: Project[] = [
     challenges: 'Designing a dense, media-heavy interface without making the component tree bloated or hard to follow.',
     role: 'Frontend Engineer',
     githubUrl: 'https://github.com/skhis008/dummy-web-streaming-sveltekit',
+    demoUrl: 'https://dummy-web-streaming-sveltekit.vercel.app/',
     imageUrl: '',
     imageFit: 'cover',
     featured: true,
@@ -352,34 +353,33 @@ export const projectsData: Project[] = [
     ]
   },
   {
-    id: 'jasa-website-kendal',
-    title: 'Kendal Website Services',
-    subtitle: 'A straightforward landing page for local web development',
-    category: 'fullstack',
-    summary: 'A lightweight service site built to explain what I build, show real work, and give local clients a direct way to reach out.',
-    description: 'Instead of overcomplicating things, I focused on clarity: what services are offered, who they help, and how to start a project. The site is fast, mobile-friendly, and easy to update as new client work comes in.',
+    id: 'doscom-university',
+    title: 'Doscom University',
+    subtitle: 'Open-source learning platform by Dian Nuswantoro Computer Club',
+    category: 'frontend',
+    summary: 'Contributed to the frontend of Doscom University by implementing loading skeletons and resolving UI bugs reported during team QA.',
+    description: 'Working in a collaborative community codebase, I focused on improving perceived loading performance and visual consistency across pages. The goal was to keep the interface responsive and clean during data transitions without disrupting existing flows.',
     architecture: [
-      'Clear single-flow layout focused on service clarity',
-      'Direct contact path without unnecessary friction',
-      'Responsive layout optimized for mobile browsers',
-      'Lightweight Go-backed setup that stays fast on slow connections'
+      'Component-based frontend built with Next.js and React',
+      'Reusable loading skeleton states for smoother data transitions',
+      'Git/GitHub branch and pull request workflow tied to QA bug reports'
     ],
-    stack: ['Go', 'HTML', 'CSS', 'Web Service'],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Git'],
     highlights: [
-      'Tailored for local businesses and clients in Kendal',
-      'Clear service breakdown and direct inquiry flow',
-      'Fast-loading, minimal footprint'
+      'Implemented loading skeletons to improve UX during data fetching',
+      'Fixed UI bugs flagged by the team QA process',
+      'Collaborated via Git/GitHub on a live community platform'
     ],
-    challenges: 'Explaining technical web services in plain terms so non-technical clients immediately understand what they are getting.',
-    role: 'Web Developer',
-    githubUrl: 'https://github.com/skhis008/jasa-website-kendal',
-    imageUrl: '/projects/jasa-website-kendal.webp',
+    challenges: 'Fixing UI issues inside an existing team codebase without introducing regressions or breaking responsive layouts.',
+    role: 'Frontend Developer Contributor',
+    demoUrl: 'https://d-kelas.doscom.org',
+    imageUrl: '/projects/doscom-university.webp',
     imageFit: 'cover',
     featured: false,
     metrics: [
-      { label: 'Language', value: 'Go' },
-      { label: 'Context', value: 'Kendal' },
-      { label: 'Type', value: 'Service Site' }
+      { label: 'Framework', value: 'Next.js' },
+      { label: 'Focus', value: 'UI & Skeleton' },
+      { label: 'Type', value: 'Contribution' }
     ]
   }
 ];
@@ -448,5 +448,21 @@ export const experienceData: ExperienceItem[] = [
       'Building practical fullstack & AI side projects'
     ],
     tech: ['Calculus', 'Programming', 'Data Structures', 'Computer Science']
+  },
+  {
+    id: 'org-doscom-university',
+    period: 'Nov 2026 – Present',
+    role: 'Frontend Developer Contributor',
+    organization: 'DOSCOM — Doscom University',
+    badge: 'Contribution',
+    category: 'project',
+    description:
+      'Contributing to the frontend of Doscom University (d-kelas.doscom.org) using Next.js. Focused on implementing loading skeletons and fixing UI bugs reported during team QA.',
+    highlights: [
+      'Implemented loading skeleton components for smoother data transitions',
+      'Fixed UI bugs flagged by team QA to keep layouts consistent and responsive',
+      'Collaborated via Git/GitHub branch and pull request workflow'
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Git']
   }
 ];
