@@ -37,7 +37,7 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
           type="button"
           onClick={() => setFlipped((v) => !v)}
           aria-pressed={flipped}
-          aria-label={flipped ? 'Close about me' : 'Open about me'}
+          aria-label={flipped ? 'Tutup info singkat' : 'Buka info singkat'}
           className="relative w-full cursor-pointer text-left [transform-style:preserve-3d]"
           style={{ aspectRatio: '4 / 5.8' }}
           animate={{ rotateY: flipped ? 180 : 0 }}
@@ -64,28 +64,28 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
             </div>
 
             <div className="mt-2.5 px-2 flex items-center justify-between text-xs font-mono text-[#CBD5E1]">
-              <span>PROFILE PHOTO</span>
-              <span>CLICK FOR ABOUT</span>
+              <span>FOTO PROFIL</span>
+              <span>KLIK UNTUK BIO</span>
             </div>
           </div>
 
           <div className="absolute inset-0 rounded-[26px] p-5 sm:p-6 bg-[#0F172A] border border-[#24324d] shadow-2xl shadow-[#0B1120]/8 [backface-visibility:hidden] [transform:rotateY(180deg)] flex flex-col justify-between overflow-hidden">
             <div>
               <p className="text-[11px] font-mono font-bold uppercase tracking-[0.18em] text-[#7DD3FC] mb-3">
-                About Me
+                Tentang Saya
               </p>
               <h3 className="text-xl font-black text-[#E2E8F0] leading-tight mb-4">
                 {profileData.name}
               </h3>
               <p className="text-[15px] sm:text-base leading-relaxed text-[#CBD5E1]">
-                Hello, I&apos;m Alif, most people call me Rio. I&apos;m a first-year Informatics Engineering student at Universitas Dian Nuswantoro, and I spend most of my free time building web apps, APIs, and AI-powered tools. Lately I&apos;ve been diving deeper into Cyber Security, and I enjoy the challenge of making things both useful and safe.
+                Halo, saya Alif Fahri Octavianto, biasa dipanggil Rio. Mahasiswa Semester 1 Teknik Informatika di Universitas Dian Nuswantoro yang memiliki ketertarikan pada pengembangan aplikasi web, REST API, dan teknologi AI. Saya juga sedang mendalami keamanan siber untuk membangun aplikasi yang fungsional, andal, dan aman.
               </p>
             </div>
 
             <div className="space-y-2 text-sm font-mono text-[#94A3B8]">
-              <p><span className="text-[#7DD3FC]">Location:</span> {profileData.contact.location}</p>
-              <p><span className="text-[#7DD3FC]">Focus:</span> Fullstack, AI, Cyber Security</p>
-              <p className="pt-3 text-[#CBD5E1]">Click to flip back</p>
+              <p><span className="text-[#7DD3FC]">Domisili:</span> {profileData.contact.location}</p>
+              <p><span className="text-[#7DD3FC]">Fokus:</span> Fullstack, AI, Keamanan Siber</p>
+              <p className="pt-3 text-[#CBD5E1]">Klik lagi untuk balik</p>
             </div>
           </div>
         </motion.button>
@@ -100,7 +100,7 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
           <MapPin className="w-4 h-4 text-[#CBD5E1]" />
           <span>Indonesia</span>
         </div>
-        <span className="text-[#1E3A5F] font-bold">Linux Enthusiasts</span>
+        <span className="text-[#1E3A5F] font-bold">Penggemar Linux</span>
       </motion.div>
     </motion.div>
   );

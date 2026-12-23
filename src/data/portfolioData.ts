@@ -2,11 +2,11 @@ import type { ProfileData, Project, TechItem, ExperienceItem } from '../types/po
 
 export const profileData: ProfileData = {
   name: 'Alif Fahri Octavianto',
-  tagline: 'Fullstack & AI Engineer • Cyber Security',
-  education: 'Informatics Engineer • Universitas Dian Nuswantoro',
-  status: 'Open to projects, learning, and good conversations',
-  bio: 'Fullstack developer & AI Engineer from Kendal who enjoys turning rough ideas into working software. I spend most of my time with Go, Rust, and modern web tools on Linux, focusing on keeping things fast, readable, and secure.',
-  experienceStart: 'Building since 2022',
+  tagline: 'Fullstack Developer & AI Enthusiats',
+  education: 'Teknik Informatika • Universitas Dian Nuswantoro',
+  status: 'Terbuka untuk proyek baru, belajar bareng, dan ngobrol seputar coding',
+  bio: 'Developer asal Kendal yang suka mengubah ide jadi aplikasi yang bisa langsung dipakai orang. Sehari-hari saya banyak ngulik tentang Go, Rust, dan web modern di Linux, dengan fokus bikin aplikasi yang cepat, rapi, dan aman.',
+  experienceStart: 'Berkarya sejak 2025',
   avatarUrl: '/foro.jpeg',
   interests: [
     'AI Engineering',
@@ -30,8 +30,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'flutter',
     color: '#47C5FB',
-    roleTag: 'Cross-Platform UI',
-    usageContext: 'Cross-platform mobile apps for Android and iOS with reactive UI and REST API integration.',
+    roleTag: 'Aplikasi Mobile',
+    usageContext: 'Sedang belajar dan mengulik tentang dunia mobile developer, target bisa membuat aplikasi untuk membantu permasalahan yang sering ditemuin masyarakat.',
     projectLinks: []
   },
   {
@@ -40,8 +40,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'nextdotjs',
     color: '#E2E8F0',
-    roleTag: 'React Framework',
-    usageContext: 'Fullstack React apps with structured routing, SSR, and clean project conventions.',
+    roleTag: 'Framework React',
+    usageContext: 'Andalan buat bikin web berbasis React yang terstruktur, cepat diakses, dan gampang dikembangkan.',
     projectLinks: ['doscom-university']
   },
   {
@@ -50,8 +50,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'nuxt',
     color: '#00DC82',
-    roleTag: 'Vue Framework',
-    usageContext: 'Vue applications with file-based routing and predictable rendering workflows.',
+    roleTag: 'Framework Vue',
+    usageContext: 'Membuat web berbasis Vue dengan struktur folder yang rapi dan alur kerja yang nyaman.',
     projectLinks: []
   },
   {
@@ -60,8 +60,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'svelte',
     color: '#FF3E00',
-    roleTag: 'Reactive Web',
-    usageContext: 'Fast, lightweight web interfaces with minimal boilerplate and smooth transitions.',
+    roleTag: 'Web Ringan & Cepat',
+    usageContext: 'Cocok untuk bikin web yang enteng, minim kode berulang, dan perpindahan halamannya mulus.',
     projectLinks: ['sveltekit-streaming']
   },
   {
@@ -70,8 +70,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'vue',
     color: '#4FC08D',
-    roleTag: 'Frontend Framework',
-    usageContext: 'Component-driven interfaces and interactive dashboards.',
+    roleTag: 'Tampilan Web',
+    usageContext: 'Membangun halaman web interaktif dan dashboard yang enak dipakai.',
     projectLinks: []
   },
   {
@@ -80,8 +80,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'react',
     color: '#61DAFB',
-    roleTag: 'Component UI',
-    usageContext: 'Reusable UI components, state management, and client-side web apps.',
+    roleTag: 'Komponen UI',
+    usageContext: 'Bikin bagian-bagian tampilan yang bisa dipakai ulang biar kode tetap bersih.',
     projectLinks: ['doscom-university']
   },
   {
@@ -90,8 +90,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'typescript',
     color: '#3178C6',
-    roleTag: 'Type Contracts',
-    usageContext: 'End-to-end type safety to catch bugs early before they hit runtime.',
+    roleTag: 'Kode Lebih Aman',
+    usageContext: 'Membantu mencegah error lebih awal sebelum aplikasi benar-benar dijalankan.',
     projectLinks: ['sveltekit-streaming', 'doscom-university']
   },
   {
@@ -100,8 +100,8 @@ export const techStackData: TechItem[] = [
     layer: 'client',
     iconKey: 'tailwindcss',
     color: '#38BDF8',
-    roleTag: 'Design Tokens',
-    usageContext: 'Rapid UI styling, consistent spacing tokens, and responsive layouts.',
+    roleTag: 'Styling Cepat',
+    usageContext: 'Bikin desain web yang rapi dan pas di layar HP maupun laptop dalam waktu singkat.',
     projectLinks: ['sveltekit-streaming', 'doscom-university']
   },
   {
@@ -110,8 +110,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'go',
     color: '#00ADD8',
-    roleTag: 'Backend Language',
-    usageContext: 'My go-to language for REST APIs, CRUD backends, and fast concurrent services.',
+    roleTag: 'Bahasa Backend',
+    usageContext: 'Bahasa favorit saya buat bikin mesin belakang layar (API) yang kencang dan stabil.',
     projectLinks: ['smartresto-ai']
   },
   {
@@ -120,8 +120,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'rust',
     color: '#F97316',
-    roleTag: 'Systems Language',
-    usageContext: 'Exploring memory-safe systems tooling and high-throughput backend services.',
+    roleTag: 'Sistem & Performa',
+    usageContext: 'Sedang mengulik infrastruktur Rust, agar bisa mengembangkan aplikasi dan web yang beforma tinggi.',
     projectLinks: []
   },
   {
@@ -130,8 +130,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'fastapi',
     color: '#009688',
-    roleTag: 'Async API',
-    usageContext: 'Wrapping Python AI models and validation logic into clean, typed REST endpoints.',
+    roleTag: 'API Python',
+    usageContext: 'Jembatan yang rapi buat menghubungkan fitur AI di Python ke tampilan web atau HP.',
     projectLinks: ['fastapi-ai-service']
   },
   {
@@ -140,8 +140,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'gin',
     color: '#008ECF',
-    roleTag: 'Go Web Framework',
-    usageContext: 'Lightweight routing, middleware, and JSON handlers for Go APIs.',
+    roleTag: 'Framework Go',
+    usageContext: 'Mempermudah mengaturan jalur data dan fitur login pada backend berbasis Go.',
     projectLinks: ['smartresto-ai']
   },
   {
@@ -150,8 +150,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'laravel',
     color: '#FF2D20',
-    roleTag: 'PHP Framework',
-    usageContext: 'Fullstack MVC apps, built-in authentication, and relational CRUD systems.',
+    roleTag: 'Framework PHP',
+    usageContext: 'Dipakai buat bikin aplikasi web lengkap dengan sistem login dan olah data yang cepat jadi.',
     projectLinks: []
   },
   {
@@ -160,8 +160,8 @@ export const techStackData: TechItem[] = [
     layer: 'backend',
     iconKey: 'bun',
     color: '#FBF0DF',
-    roleTag: 'JS Runtime',
-    usageContext: 'Fast package management, scripting, and running TypeScript tooling without extra setup.',
+    roleTag: 'Runtime Modern',
+    usageContext: 'Bikin proses instalasi paket dan jalanin proyek JavaScript/TypeScript jadi jauh lebih ngebut.',
     projectLinks: []
   },
   {
@@ -170,8 +170,8 @@ export const techStackData: TechItem[] = [
     layer: 'database',
     iconKey: 'postgresql',
     color: '#4169E1',
-    roleTag: 'Relational Core',
-    usageContext: 'Primary relational database for structured schemas, indexing, and reliable transactions.',
+    roleTag: 'Database Utama',
+    usageContext: 'Tempat penyimpanan data utama yang terstruktur, kuat, dan bisa diandalkan.',
     projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
@@ -180,8 +180,8 @@ export const techStackData: TechItem[] = [
     layer: 'database',
     iconKey: 'mysql',
     color: '#4479A1',
-    roleTag: 'Transactional DB',
-    usageContext: 'Standard relational storage for web applications and CRUD backends.',
+    roleTag: 'Database Klasik',
+    usageContext: 'Pilihan praktis buat menyimpan data aplikasi web sehari-hari.',
     projectLinks: []
   },
   {
@@ -190,8 +190,8 @@ export const techStackData: TechItem[] = [
     layer: 'database',
     iconKey: 'mongodb',
     color: '#47A248',
-    roleTag: 'Document DB',
-    usageContext: 'Document-based storage when data shapes need room to change quickly.',
+    roleTag: 'Database Fleksibel',
+    usageContext: 'Enak dipakai saat bentuk data aplikasi masih sering berubah-ubah.',
     projectLinks: []
   },
   {
@@ -200,8 +200,8 @@ export const techStackData: TechItem[] = [
     layer: 'database',
     iconKey: 'neon',
     color: '#00E599',
-    roleTag: 'Serverless Postgres',
-    usageContext: 'Cloud-hosted Postgres for quick deployments and branchable databases.',
+    roleTag: 'Database Cloud',
+    usageContext: 'Database online yang praktis buat eksperimen dan rilis aplikasi tanpa ribet.',
     projectLinks: []
   },
   {
@@ -210,8 +210,8 @@ export const techStackData: TechItem[] = [
     layer: 'database',
     iconKey: 'supabase',
     color: '#3FCF8E',
-    roleTag: 'Cloud Postgres',
-    usageContext: 'Managed Postgres and auth when I want to ship a prototype fast.',
+    roleTag: 'Database & Auth',
+    usageContext: 'Solusi serba ada saat pengen bikin purwarupa aplikasi yang butuh database dan login cepat.',
     projectLinks: ['smartresto-ai']
   },
   {
@@ -220,8 +220,8 @@ export const techStackData: TechItem[] = [
     layer: 'devops',
     iconKey: 'linux',
     color: '#FCC624',
-    roleTag: 'System OS',
-    usageContext: 'My daily driver for coding, shell scripting, and managing deployment servers.',
+    roleTag: 'Sistem Harian',
+    usageContext: 'Sistem operasi utama saya buat ngoding, ngatur server, dan aktivitas harian.',
     projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
@@ -230,8 +230,8 @@ export const techStackData: TechItem[] = [
     layer: 'devops',
     iconKey: 'docker',
     color: '#2496ED',
-    roleTag: 'Containerization',
-    usageContext: 'Packaging backend services into containers so they run the same everywhere.',
+    roleTag: 'Paket Aplikasi',
+    usageContext: 'Biar aplikasi bisa jalan lancar di komputer saya maupun di server tanpa beda pengaturan.',
     projectLinks: ['smartresto-ai', 'fastapi-ai-service']
   },
   {
@@ -240,8 +240,8 @@ export const techStackData: TechItem[] = [
     layer: 'devops',
     iconKey: 'git',
     color: '#F05032',
-    roleTag: 'Version Control',
-    usageContext: 'Version history, feature branching, and keeping project iterations organized.',
+    roleTag: 'Riwayat Kode',
+    usageContext: 'Mencatat setiap perubahan kode dan memudahkan kerja bareng tim tanpa saling timpa.',
     projectLinks: ['smartresto-ai', 'fastapi-ai-service', 'sveltekit-streaming', 'doscom-university']
   },
   {
@@ -250,8 +250,8 @@ export const techStackData: TechItem[] = [
     layer: 'devops',
     iconKey: 'vercel',
     color: '#E2E8F0',
-    roleTag: 'Edge Deployment',
-    usageContext: 'Zero-config frontend hosting with instant preview builds on every push.',
+    roleTag: 'Hosting Web',
+    usageContext: 'Tempat rilis tampilan web secara instan setiap kali ada pembaruan kode.',
     projectLinks: ['sveltekit-streaming']
   }
 ];
@@ -260,23 +260,23 @@ export const projectsData: Project[] = [
   {
     id: 'smartresto-ai',
     title: 'SmartResto AI',
-    subtitle: 'Backend API & AI-assisted engine for a restaurant self-order system',
+    subtitle: 'Sistem belakang layar & asisten AI untuk pesan makanan mandiri di restoran',
     category: 'backend',
-    summary: 'A Go (Gin) backend service powering QR table ordering, role-based restaurant operations, PostgreSQL persistence, and grounded Google Gemini AI recommendations.',
-    description: 'I built the backend architecture for a restaurant ordering platform covering customer self-order flows, kitchen/cashier status tracking, and an AI waiter endpoint. The API handles JWT authentication, role-based access control (Admin, Cashier, Kitchen), and resilient Gemini AI calls with multi-model fallback.',
+    summary: 'Aplikasi backend pakai Go yang mengatur pesanan lewat scan QR di meja, alur kerja staf restoran, hingga rekomendasi menu pintar dari Google Gemini AI.',
+    description: 'Saya merancang bagian backend untuk sistem restoran mandiri. Pelanggan bisa pesan langsung dari meja, staf dapur dan kasir bisa memantau status pesanan, plus ada asisten AI yang bantu kasih saran menu. Semuanya dilengkapi sistem login dengan hak akses berbeda (Admin, Kasir, Dapur).',
     architecture: [
-      'RESTful Go (Gin + GORM) API with JWT auth & role-based access control (Admin, Cashier, Kitchen)',
-      'PostgreSQL (Supabase) persistence for menus, orders, and real-time status updates',
-      'Google GenAI SDK integration with multi-model fallback, prompt sanitization, and local graceful fallback',
-      'Swagger API documentation and multi-stage Docker setup for consistent deployment'
+      'Sistem API dengan Go (Gin) yang mengatur login dan peran masing-masing staf',
+      'Data menu, pesanan, dan status disimpan rapi di PostgreSQL (Supabase)',
+      'Terhubung ke Google Gemini AI dengan jalur cadangan kalau server AI sedang sibuk',
+      'Dilengkapi dokumentasi dan Docker supaya gampang dipasang di server mana pun'
     ],
     stack: ['Go', 'Gin', 'PostgreSQL', 'Supabase', 'Gemini AI', 'Docker'],
     highlights: [
-      'Built REST endpoints for QR table/takeaway ordering and live order status tracking',
-      'Integrated grounded AI menu recommendations, cart upsell logic, and staff copywriter endpoints',
-      'Added multi-model Gemini fallback so API rate limits or transient 503 spikes do not break checkout'
+      'Alur lengkap dari scan QR meja, pesan makan, sampai pantau status pesanan secara langsung',
+      'Fitur AI untuk bantu rekomendasi menu, saran tambahan di keranjang, dan draf promosi staf',
+      'Ada sistem cadangan otomatis sehingga pelanggan tetap bisa bayar meski layanan AI lagi gangguan'
     ],
-    challenges: 'Keeping AI recommendations strictly grounded in live database inventory while preventing API rate limits or transient 503 spikes from interrupting customer checkout.',
+    challenges: 'Memastikan AI hanya merekomendasikan menu yang benar-benar ada di database, dan menjaga proses bayar tetap lancar saat koneksi ke AI sedang penuh.',
     role: 'Backend & AI Engineer',
     githubUrl: 'https://github.com/skhis008/web-resto-with-ai',
     demoUrl: 'https://smartresto-ai.vercel.app',
@@ -284,62 +284,62 @@ export const projectsData: Project[] = [
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Backend', value: 'Go + Gin' },
-      { label: 'AI Engine', value: 'Gemini SDK' },
-      { label: 'Role', value: 'Backend API' }
+      { label: 'Mesin', value: 'Go + Gin' },
+      { label: 'AI', value: 'Gemini SDK' },
+      { label: 'Fokus', value: 'Backend API' }
     ]
   },
   {
     id: 'fastapi-ai-service',
     title: 'FastAPI AI Service',
-    subtitle: 'A lightweight Python API wrapper for AI features',
+    subtitle: 'Layanan Python sederhana untuk menghubungkan fitur AI ke aplikasi',
     category: 'fullstack',
-    summary: 'A FastAPI service that turns raw AI model calls into clean, validated REST endpoints ready for any frontend.',
-    description: 'I built this to practice wrapping AI workflows in a reliable Python backend. FastAPI handles strict input/output validation and routing, while the model inference logic stays decoupled so it is easy to swap models, test locally, or deploy in Docker.',
+    summary: 'Layanan backend ringan yang membungkus fitur AI menjadi jalur data yang rapi dan siap dipakai oleh web maupun aplikasi HP.',
+    description: 'Proyek ini saya buat untuk belajar cara mengelola fitur AI di Python dengan rapi. Data yang masuk dan keluar diperiksa dulu agar selalu sesuai aturan, sementara bagian AI-nya dipisah supaya gampang diganti atau dites tanpa mengacak-acak bagian lain.',
     architecture: [
-      'Dedicated FastAPI endpoints per AI task',
-      'Strict request and response schemas using Pydantic',
-      'Model configuration isolated from HTTP route handlers',
-      'Container-ready setup for consistent local or cloud runs'
+      'Jalur khusus untuk tiap fungsi AI agar mudah diatur',
+      'Pengecekan data otomatis supaya minim error saat dipakai',
+      'Pengaturan AI dipisah dari kode utama agar gampang gonta-ganti model',
+      'Sudah siap dijalankan di komputer lokal maupun di server'
     ],
     stack: ['Python', 'FastAPI', 'AI Service', 'REST API', 'PostgreSQL', 'Docker'],
     highlights: [
-      'Typed request and response validation with FastAPI',
-      'Decoupled AI logic for easier testing and model swapping',
-      'Ready to plug into web or mobile clients'
+      'Validasi data yang rapi dan jelas untuk setiap permintaan',
+      'Kode AI terpisah sehingga lebih gampang dirawat dan diuji',
+      'Siap disambungkan ke berbagai jenis tampilan aplikasi'
     ],
-    challenges: 'Keeping the AI inference code separate from the HTTP layer so I could tweak prompts or swap models without breaking API contracts.',
+    challenges: 'Merapikan struktur kode supaya saat saya ingin mengubah cara kerja AI, tampilan depan atau aplikasi lain tidak perlu ikut diubah.',
     role: 'AI & Backend Engineer',
     githubUrl: 'https://github.com/skhis008/fast-api-with-ai',
     imageUrl: '/projects/fast-api-with-ai.webp',
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Runtime', value: 'Python' },
-      { label: 'Framework', value: 'FastAPI' },
-      { label: 'Focus', value: 'AI Endpoints' }
+      { label: 'Bahasa', value: 'Python' },
+      { label: 'Alat', value: 'FastAPI' },
+      { label: 'Fokus', value: 'Fitur AI' }
     ]
   },
   {
     id: 'sveltekit-streaming',
     title: 'SvelteKit Streaming UI',
-    subtitle: 'A fast, media-focused web interface built with SvelteKit',
+    subtitle: 'Tampilan web streaming yang ringan dan gesit dengan SvelteKit',
     category: 'fullstack',
-    summary: 'A streaming-inspired web app built with SvelteKit to explore snappy navigation, clean component structure, and responsive layouts.',
-    description: 'I used this project to push my SvelteKit skills further combining file-based routing, reusable media cards, and smooth layout transitions while keeping the code readable. Most of the focus went into UI responsiveness and state organization.',
+    summary: 'Eksperimen bikin aplikasi web mirip platform nonton film pakai SvelteKit agar perpindahan halaman terasa cepat dan nyaman di mata.',
+    description: 'Lewat proyek ini, saya mengasah cara membuat tampilan yang padat namun tetap rapi dan enak dilihat di HP maupun laptop. Fokus utamanya adalah kecepatan saat berpindah halaman dan kerapian susunan kode komponen.',
     architecture: [
-      'File-based routing and layouts powered by SvelteKit',
-      'Modular UI components for media grids and navigation',
-      'Mobile-first responsive design with Tailwind CSS',
-      'Structured data layer ready to connect to a live media API'
+      'Pengaturan halaman yang praktis bawaan SvelteKit',
+      'Kartu media dan navigasi yang dibuat modular agar gampang dipakai ulang',
+      'Tampilan responsif dengan Tailwind CSS yang pas di berbagai ukuran layar',
+      'Struktur data sudah disiapkan jika nanti ingin disambungkan ke API sungguhan'
     ],
     stack: ['SvelteKit', 'Svelte', 'TypeScript', 'Tailwind CSS'],
     highlights: [
-      'Snappy page transitions and modular Svelte components',
-      'Responsive grid layout tuned for desktop and mobile',
-      'Clean TypeScript interfaces across UI components'
+      'Perpindahan halaman terasa enteng dan cepat',
+      'Nyaman dibuka baik di layar komputer maupun ponsel',
+      'Struktur kode bersih dan mudah dibaca ulang'
     ],
-    challenges: 'Designing a dense, media-heavy interface without making the component tree bloated or hard to follow.',
+    challenges: 'Menyusun banyak poster dan informasi media dalam satu halaman tanpa bikin tampilan terasa penuh atau kodenya berantakan.',
     role: 'Frontend Engineer',
     githubUrl: 'https://github.com/skhis008/dummy-web-streaming-sveltekit',
     demoUrl: 'https://dummy-web-streaming-sveltekit.vercel.app/',
@@ -347,39 +347,39 @@ export const projectsData: Project[] = [
     imageFit: 'cover',
     featured: true,
     metrics: [
-      { label: 'Framework', value: 'SvelteKit' },
-      { label: 'Language', value: 'TypeScript' },
-      { label: 'Focus', value: 'Streaming UI' }
+      { label: 'Alat', value: 'SvelteKit' },
+      { label: 'Bahasa', value: 'TypeScript' },
+      { label: 'Fokus', value: 'Tampilan Web' }
     ]
   },
   {
     id: 'doscom-university',
     title: 'Doscom University',
-    subtitle: 'Open-source learning platform by Dian Nuswantoro Computer Club',
+    subtitle: 'Platform belajar terbuka dari komunitas Dian Nuswantoro Computer Club',
     category: 'frontend',
-    summary: 'Contributed to the frontend of Doscom University by implementing loading skeletons and resolving UI bugs reported during team QA.',
-    description: 'Working in a collaborative community codebase, I focused on improving perceived loading performance and visual consistency across pages. The goal was to keep the interface responsive and clean during data transitions without disrupting existing flows.',
+    summary: 'Ikut merapikan tampilan Doscom University dengan menambahkan animasi tunggu (loading skeleton) dan membereskan beberapa bug tampilan dari hasil pengecekan tim.',
+    description: 'Di proyek komunitas ini, saya fokus membuat pengalaman membuka halaman terasa lebih halus saat data masih dimuat. Selain itu, saya juga membantu memperbaiki tampilan yang kurang pas tanpa mengganggu fitur yang sudah berjalan normal.',
     architecture: [
-      'Component-based frontend built with Next.js and React',
-      'Reusable loading skeleton states for smoother data transitions',
-      'Git/GitHub branch and pull request workflow tied to QA bug reports'
+      'Tampilan berbasis komponen menggunakan Next.js dan React',
+      'Efek tunggu (skeleton) yang rapi saat halaman sedang mengambil data',
+      'Kerja bareng tim lewat GitHub berdasarkan daftar temuan bug'
     ],
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Git'],
     highlights: [
-      'Implemented loading skeletons to improve UX during data fetching',
-      'Fixed UI bugs flagged by the team QA process',
-      'Collaborated via Git/GitHub on a live community platform'
+      'Menambahkan tampilan tunggu agar pengguna nyaman saat menunggu data muncul',
+      'Memperbaiki beberapa bug tampilan yang dilaporkan tim penguji',
+      'Terbiasa kolaborasi langsung di proyek komunitas yang aktif'
     ],
-    challenges: 'Fixing UI issues inside an existing team codebase without introducing regressions or breaking responsive layouts.',
-    role: 'Frontend Developer Contributor',
+    challenges: 'Memperbaiki kode milik tim tanpa sengaja merusak bagian atau tata letak halaman lain yang sudah jalan.',
+    role: 'Kontributor Frontend',
     demoUrl: 'https://d-kelas.doscom.org',
     imageUrl: '/projects/webdu.png',
     imageFit: 'cover',
     featured: false,
     metrics: [
-      { label: 'Framework', value: 'Next.js' },
-      { label: 'Focus', value: 'UI & Skeleton' },
-      { label: 'Type', value: 'Contribution' }
+      { label: 'Alat', value: 'Next.js' },
+      { label: 'Fokus', value: 'Tampilan & UX' },
+      { label: 'Tipe', value: 'Kontribusi' }
     ]
   }
 ];
@@ -388,80 +388,80 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 'edu-smk-rpl',
     period: '2022 – 2025',
-    role: 'SMK — Software Engineering',
+    role: 'SMK — Rekayasa Perangkat Lunak',
     organization: 'SMKS BINA UTAMA KENDAL',
-    badge: 'Formal Education',
+    badge: 'Pendidikan',
     category: 'education',
     description:
-      'This is where I wrote my first lines of code, algorithms, HTML/CSS, PHP, and simple websites. The assignments were small, but they made me realize I wanted to keep building for the web.',
+      'Di sinilah saya pertama kali kenal dunia coding—mulai dari logika dasar, bikin halaman HTML/CSS, sampai nyoba PHP. Walau proyeknya masih sederhana, dari sini saya yakin pengen terus berkarya di dunia web.',
     highlights: [
-      'Algorithm and programming logic fundamentals',
-      'HTML, CSS, PHP, and simple web pages',
-      'Early database and backend logic with PHP'
+      'Belajar logika dan dasar-dasar pemrograman',
+      'Membuat halaman web sederhana dengan HTML, CSS, dan PHP',
+      'Mengenal dasar pengolahan data untuk backend'
     ],
-    tech: ['Algorithms', 'HTML', 'CSS', 'PHP', 'Web Basics']
+    tech: ['Logika Dasar', 'HTML', 'CSS', 'PHP', 'Dasar Web']
   },
   {
     id: 'exp-pkl-panda-komputer',
     period: '2023 – 2024',
-    role: 'Internship — Computer Technician',
+    role: 'Magang — Teknisi Komputer',
     organization: 'Panda Komputer',
-    badge: 'Internship',
+    badge: 'Magang',
     category: 'work',
     description:
-      'Worked hands-on assembling and repairing PCs, installing operating systems, setting up basic networks, and helping customers troubleshoot daily issues. It taught me how to diagnose problems methodically instead of guessing.',
+      'Terjun langsung merakit dan memperbaiki PC, instal ulang sistem, setting jaringan ringan, sampai melayani kendala harian pelanggan. Pengalaman ini ngajarin saya buat nyari akar masalah dengan runtut, bukan asal tebak.',
     highlights: [
-      'PC hardware assembly, diagnostics, and repair',
-      'OS installation and system configuration',
-      'Basic local networking and direct customer support'
+      'Rakit, cek kerusakan, dan servis perangkat komputer',
+      'Instalasi sistem operasi dan pengaturan dasar',
+      'Setup jaringan lokal dan bantu keluhan pelanggan secara langsung'
     ],
-    tech: ['Hardware', 'OS Installation', 'Basic Networking', 'Troubleshooting']
+    tech: ['Perakitan PC', 'Instalasi OS', 'Jaringan Dasar', 'Troubleshooting']
   },
   {
     id: 'edu-lulus-smk',
     period: '2025',
-    role: 'High School Graduate & Self-Paced Bridge',
-    organization: 'High School → University',
-    badge: 'Transition',
+    role: 'Lulus SMK & Belajar Mandiri',
+    organization: 'Jeda menuju Kuliah',
+    badge: 'Transisi',
     category: 'project',
     description:
-      'Used the gap between high school and university to level up my fullstack fundamentals, diving deeper into modern JavaScript, Go backends, and relational databases.',
+      'Waktu jeda sebelum masuk kuliah saya pakai buat memperdalam skill fullstack: belajar JavaScript modern, bikin backend pakai Go, dan lebih rapi dalam mengolah database.',
     highlights: [
-      'Modern frontend workflows with React, Vue, and TypeScript',
-      'Building REST APIs with Go and relational databases',
-      'Preparing for computer science coursework'
+      'Mendalami pembuatan web modern dengan React, Vue, dan TypeScript',
+      'Belajar bikin API sendiri menggunakan Go dan database',
+      'Menyiapkan bekal sebelum mulai kuliah informatika'
     ],
     tech: ['JavaScript', 'React', 'Vue', 'Bun', 'Golang', 'Database']
   },
   {
     id: 'edu-udinus',
-    period: '2026 – Present',
-    role: 'Undergraduate Informatics Student',
+    period: '2026 – Sekarang',
+    role: 'Mahasiswa S1 Informatika',
     organization: 'Universitas Dian Nuswantoro, Semarang',
-    badge: 'Formal Education',
+    badge: 'Pendidikan',
     category: 'education',
     description:
-      'Currently studying Informatics at UDINUS, covering calculus, algorithms, and data structures. Outside lectures, I spend my time shipping real projects so the theory sticks.',
+      'Saat ini sedang kuliah Informatika di UDINUS sambil mendalami algoritma, kalkulus, dan struktur data. Di luar jam kelas, saya tetap aktif bikin proyek nyata biar ilmu di kampus nggak cuma berhenti di teori.',
     highlights: [
-      'Calculus and core programming fundamentals',
-      'Data structures and algorithmic problem solving',
-      'Building practical fullstack & AI side projects'
+      'Belajar kalkulus dan fondasi pemrograman',
+      'Mendalami struktur data dan cara memecahkan masalah',
+      'Membangun proyek sampingan fullstack dan AI'
     ],
-    tech: ['Calculus', 'Programming', 'Data Structures', 'Computer Science']
+    tech: ['Kalkulus', 'Pemrograman', 'Struktur Data', 'Ilmu Komputer']
   },
   {
     id: 'org-doscom-university',
-    period: 'Nov 2026 – Present',
-    role: 'Frontend Developer Contributor',
+    period: 'Nov 2026 – Sekarang',
+    role: 'Kontributor Frontend Developer',
     organization: 'DOSCOM — Doscom University',
-    badge: 'Contribution',
+    badge: 'Kontribusi',
     category: 'project',
     description:
-      'Contributing to the frontend of Doscom University (d-kelas.doscom.org) using Next.js. Focused on implementing loading skeletons and fixing UI bugs reported during team QA.',
+      'Ikut berkontribusi di platform belajar Doscom University (d-kelas.doscom.org) pakai Next.js. Tugas saya seputar bikin tampilan loading yang mulus dan membereskan bug tampilan dari pengecekan tim.',
     highlights: [
-      'Implemented loading skeleton components for smoother data transitions',
-      'Fixed UI bugs flagged by team QA to keep layouts consistent and responsive',
-      'Collaborated via Git/GitHub branch and pull request workflow'
+      'Membuat efek loading (skeleton) agar perpindahan data terasa lebih halus',
+      'Membereskan bug tampilan supaya tetap rapi di berbagai layar',
+      'Bekerja bareng tim lewat alur Git dan GitHub'
     ],
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Git']
   }

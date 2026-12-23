@@ -13,26 +13,26 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
     {
       id: 'web',
       icon: <Code2 className="w-5 h-5 text-[#1E3A5F]" />,
-      title: 'Fullstack Web Development',
-      subtitle: 'Gin Monolith & Modern React Ecosystem',
-      desc: 'Building end-to-end web applications with Gin, Go, and Rust backends plus modern React, Next.js, Nuxt.js, and TypeScript frontends. Experienced in relational database modeling, SQL query optimization, REST API integration, and responsive reactive interfaces.',
+      title: 'Fullstack Developer',
+      subtitle: 'Backend Gin & Ekosistem React Modern',
+      desc: 'Saya terbiasa mengembangkan aplikasi web secara menyeluruh, mulai dari sisi backend menggunakan Go, Gin, dan FastAPI hingga pengembangan frontend dengan React, Next.js, Nuxt.js, dan TypeScript. Memiliki pemahaman dalam perancangan database, optimasi query, integrasi API, serta pengembangan antarmuka yang responsif, intuitif, dan konsisten di berbagai perangkat.',
       tags: ['Gin', 'Go', 'Rust', 'React', 'Next.js', 'Nuxt.js', 'TypeScript', 'PostgreSQL', 'MySQL']
     },
     {
       id: 'mobile',
       icon: <Cpu className="w-5 h-5 text-[#1E3A5F]" />,
-      title: 'Mobile App Engineering',
-      subtitle: 'Cross-Platform Android & iOS Applications',
-      desc: 'Developing cross-platform mobile applications with Flutter and Dart. Handling reactive state management architecture, RESTful API consumption, local/cloud data persistence, and stable app performance on Android and iOS.',
-      tags: ['Flutter', 'Dart SDK', 'Mobile Architecture', 'State Management', 'REST APIs', 'Supabase']
+      title: 'Aplikasi Mobile',
+      subtitle: 'Satu Kode untuk Android & iOS',
+      desc: 'mempelajari pengembangan aplikasi mobile lintas platform menggunakan Flutter dan Dart. Berfokus pada pemahaman pengelolaan alur data, integrasi API, penyimpanan data lokal dan cloud, serta pengembangan antarmuka yang responsif dan fungsional untuk perangkat Android dan iOS.',
+      tags: ['Flutter', 'Dart SDK', 'Arsitektur Mobile', 'State Management', 'REST APIs', 'Supabase']
     },
     {
       id: 'linux',
       icon: <Terminal className="w-5 h-5 text-[#1E3A5F]" />,
-      title: 'Linux & DevOps Workflows',
-      subtitle: 'NixOS Daily Driver & Server Management',
-      desc: 'Using NixOS as a daily operating system with declarative Flakes configuration. Experienced with Linux server management (Debian/Arch), Docker containerization, Bash script automation, and Git collaboration workflows.',
-      tags: ['NixOS Flakes', 'Arch Linux', 'Debian Server', 'Docker', 'Git Branching', 'Bash CLI']
+      title: 'Alur Kerja Linux & Server',
+      subtitle: 'Debian & Arch Linux',
+      desc: 'Menggunakan Linux (Debian dan Arch) sebagai sistem operasi untuk kebutuhan pengembangan. Memiliki pemahaman dalam pengelolaan lingkungan Linux, penggunaan Docker untuk menjalankan aplikasi, otomatisasi tugas menggunakan Bash, serta kolaborasi dan pengelolaan kode proyek menggunakan Git.',
+      tags: ['Arch Linux', 'Debian Server', 'Docker', 'Git Branching', 'Bash CLI']
     }
   ];
 
@@ -126,7 +126,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
 
           <div className="pt-3 border-t border-[#24324d]">
             <span className="text-xs sm:text-sm font-mono font-bold text-[#CBD5E1] block mb-2">
-              TECH STACK:
+              ALAT & TEKNOLOGI:
             </span>
             <div className="flex flex-wrap gap-2">
               {pillars[activePillar].tags.map((t) => (
@@ -154,10 +154,10 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
           className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
           <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
-            Clean Architecture
+            Kode Rapi & Terstruktur
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Organized code structure with separated dependencies and high modularity.
+            Mengutamakan penulisan kode yang terstruktur, modular, dan mudah dipelihara agar pengembangan serta pengelolaan proyek dapat berjalan lebih efektif.
           </p>
         </motion.div>
 
@@ -171,10 +171,10 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
           className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
           <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
-            Type-Safe Contract
+            Alur Data Aman
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Full type safety from database schema to client interactions.
+            Menerapkan konsistensi tipe data di setiap lapisan aplikasi, mulai dari database, backend, hingga frontend untuk menjaga integritas dan keakuratan data.
           </p>
         </motion.div>
 
@@ -188,10 +188,10 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
           className="p-3 rounded-2xl bg-[#131C2E] border border-[#24324d] shadow-sm"
         >
           <span className="text-xs sm:text-sm font-bold text-[#E2E8F0] block">
-            Linux Workflows
+            Alur Kerja Linux
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Declarative NixOS configuration, Docker containerization, and terminal efficiency.
+            Terbiasa menggunakan lingkungan Linux (Debian dan Arch), memanfaatkan Docker untuk pengelolaan aplikasi, serta mengoptimalkan alur kerja melalui penggunaan terminal dan perintah CLI.
           </p>
         </motion.div>
       </div>

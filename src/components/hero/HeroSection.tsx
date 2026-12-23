@@ -20,7 +20,7 @@ export const HeroSection: React.FC = () => {
           <HeroPhysicsStage ref={stageRef} onSplash={() => {}} onRipple={() => {}} />
 
           <p className="mt-3 sm:mt-4 max-w-xl text-center text-sm sm:text-lg text-[#E2E8F0] font-medium leading-relaxed drop-shadow-md px-2">
-            I build web apps, backend systems, and AI tools with security in mind from the start.
+            Saya bikin web application, sistem backend, dan fitur AI dengan keamanan yang sudah dipikirkan sejak awal.
           </p>
 
           <div className="mt-4 sm:mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3.5 px-2">
@@ -29,7 +29,7 @@ export const HeroSection: React.FC = () => {
               onClick={handleScrollToProjects}
               icon={<ArrowDown className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
             >
-              View Projects
+              Lihat Proyek
             </TactileButton>
 
             <a
@@ -40,7 +40,7 @@ export const HeroSection: React.FC = () => {
               className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#18253D] hover:bg-[#18253D] text-[#E2E8F0] border border-[#24324d] hover:border-[#24324d]/60 font-medium text-sm sm:text-base transition-all select-none cursor-pointer hover:-translate-y-0.5"
             >
               <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#38BDF8]" />
-              <span>Download CV</span>
+              <span>Unduh CV</span>
             </a>
 
             <a
