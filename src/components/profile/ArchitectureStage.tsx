@@ -15,7 +15,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
       icon: <Code2 className="w-5 h-5 text-[#1E3A5F]" />,
       title: 'Fullstack Developer',
       subtitle: 'Backend Gin & Ekosistem React Modern',
-      desc: 'Saya terbiasa mengembangkan aplikasi web secara menyeluruh, mulai dari sisi backend menggunakan Go, Gin, dan FastAPI hingga pengembangan frontend dengan React, Next.js, Nuxt.js, dan TypeScript. Memiliki pemahaman dalam perancangan database, optimasi query, integrasi API, serta pengembangan antarmuka yang responsif, intuitif, dan konsisten di berbagai perangkat.',
+      desc: 'Saya memiliki pengalaman dalam mengembangkan aplikasi web secara menyeluruh, mulai dari sisi backend menggunakan Go, Gin, dan FastAPI hingga pengembangan frontend dengan React, Next.js, Nuxt.js, dan TypeScript. Selain itu, saya memahami perancangan basis data, optimasi kueri, integrasi API, serta pembangunan antarmuka yang responsif dan konsisten di berbagai perangkat.',
       tags: ['Gin', 'Go', 'Rust', 'React', 'Next.js', 'Nuxt.js', 'TypeScript', 'PostgreSQL', 'MySQL']
     },
     {
@@ -23,7 +23,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
       icon: <Cpu className="w-5 h-5 text-[#1E3A5F]" />,
       title: 'Aplikasi Mobile',
       subtitle: 'Satu Kode untuk Android & iOS',
-      desc: 'mempelajari pengembangan aplikasi mobile lintas platform menggunakan Flutter dan Dart. Berfokus pada pemahaman pengelolaan alur data, integrasi API, penyimpanan data lokal dan cloud, serta pengembangan antarmuka yang responsif dan fungsional untuk perangkat Android dan iOS.',
+      desc: 'Saat ini saya sedang mendalami pengembangan aplikasi mobile lintas platform menggunakan Flutter dan Dart. Fokus pembelajaran saya mencakup pengelolaan alur data, integrasi API, penyimpanan lokal maupun berbasis cloud, serta perancangan antarmuka yang fungsional dan nyaman digunakan di perangkat Android maupun iOS.',
       tags: ['Flutter', 'Dart SDK', 'Arsitektur Mobile', 'State Management', 'REST APIs', 'Supabase']
     },
     {
@@ -31,7 +31,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
       icon: <Terminal className="w-5 h-5 text-[#1E3A5F]" />,
       title: 'Alur Kerja Linux & Server',
       subtitle: 'Debian & Arch Linux',
-      desc: 'Menggunakan Linux (Debian dan Arch) sebagai sistem operasi untuk kebutuhan pengembangan. Memiliki pemahaman dalam pengelolaan lingkungan Linux, penggunaan Docker untuk menjalankan aplikasi, otomatisasi tugas menggunakan Bash, serta kolaborasi dan pengelolaan kode proyek menggunakan Git.',
+      desc: 'Saya menggunakan Linux (Debian dan Arch) sebagai sistem operasi utama untuk kebutuhan pengembangan. Saya terbiasa mengelola lingkungan sistem Linux, memanfaatkan Docker untuk menjalankan aplikasi secara konsisten, menyusun skrip otomatisasi menggunakan Bash, serta berkolaborasi dan mengelola kode proyek melalui Git.',
       tags: ['Arch Linux', 'Debian Server', 'Docker', 'Git Branching', 'Bash CLI']
     }
   ];
@@ -157,7 +157,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
             Kode Rapi & Terstruktur
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Mengutamakan penulisan kode yang terstruktur, modular, dan mudah dipelihara agar pengembangan serta pengelolaan proyek dapat berjalan lebih efektif.
+            Mengutamakan penulisan kode yang terstruktur, modular, dan mudah dipelihara agar pengembangan proyek dapat berjalan lebih efektif.
           </p>
         </motion.div>
 
@@ -174,7 +174,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
             Alur Data Aman
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Menerapkan konsistensi tipe data di setiap lapisan aplikasi, mulai dari database, backend, hingga frontend untuk menjaga integritas dan keakuratan data.
+            Menjaga konsistensi tipe data di setiap lapisan aplikasi, mulai dari basis data, backend, hingga frontend demi keakuratan data.
           </p>
         </motion.div>
 
@@ -191,7 +191,7 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
             Alur Kerja Linux
           </span>
           <p className="text-xs sm:text-sm text-[#94A3B8] mt-1 leading-relaxed">
-            Terbiasa menggunakan lingkungan Linux (Debian dan Arch), memanfaatkan Docker untuk pengelolaan aplikasi, serta mengoptimalkan alur kerja melalui penggunaan terminal dan perintah CLI.
+            Terbiasa bekerja di lingkungan Linux (Debian dan Arch), memanfaatkan Docker, serta mengoptimalkan efisiensi melalui terminal dan CLI.
           </p>
         </motion.div>
       </div>

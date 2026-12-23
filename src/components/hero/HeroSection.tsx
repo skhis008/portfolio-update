@@ -20,7 +20,7 @@ export const HeroSection: React.FC = () => {
           <HeroPhysicsStage ref={stageRef} onSplash={() => {}} onRipple={() => {}} />
 
           <p className="mt-3 sm:mt-4 max-w-xl text-center text-sm sm:text-lg text-[#E2E8F0] font-medium leading-relaxed drop-shadow-md px-2">
-            Saya bikin web application, sistem backend, dan fitur AI dengan keamanan yang sudah dipikirkan sejak awal.
+            Membangun aplikasi web, sistem backend, dan fitur AI dengan pendekatan keamanan sejak awal.
           </p>
 
           <div className="mt-4 sm:mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3.5 px-2">
