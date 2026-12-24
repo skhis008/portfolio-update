@@ -188,12 +188,12 @@ const sectionThemes: Record<string, NavbarThemeConfig> = {
 };
 
 const navItems = [
-  { label: 'Profile', id: 'about' },
-  { label: 'Projects', id: 'projects' },
-  { label: 'Tech Stack', id: 'stack' },
-  { label: 'Activity', id: 'activity' },
-  { label: 'Journey', id: 'journey' },
-  { label: 'Contact', id: 'contact' },
+  { label: 'Profil', id: 'about' },
+  { label: 'Proyek', id: 'projects' },
+  { label: 'Teknologi', id: 'stack' },
+  { label: 'Aktivitas', id: 'activity' },
+  { label: 'Perjalanan', id: 'journey' },
+  { label: 'Kontak', id: 'contact' },
 ];
 
 export const NavigationBar: React.FC = () => {
@@ -342,13 +342,13 @@ export const NavigationBar: React.FC = () => {
             type="button"
             onClick={() => copy(profileData.contact.email)}
             className={`flex shrink-0 items-center gap-2 px-4 py-2 rounded-full border text-sm font-mono transition-all duration-300 backdrop-blur-md cursor-pointer group active:scale-95 ${currentTheme.emailBtnBg} ${currentTheme.emailBtnBorder} ${currentTheme.emailBtnText}`}
-            title={`Copy email: ${profileData.contact.email}`}
-            aria-label={`Copy email ${profileData.contact.email}`}
+            title={`Salin email: ${profileData.contact.email}`}
+            aria-label={`Salin email ${profileData.contact.email}`}
           >
             {copied ? (
               <>
                 <Check className={`w-3.5 h-3.5 ${currentTheme.emailIconColor}`} />
-                <span className={`font-bold ${currentTheme.emailBtnText}`}>Copied!</span>
+                <span className={`font-bold ${currentTheme.emailBtnText}`}>Tersalin!</span>
               </>
             ) : (
               <>
@@ -364,7 +364,7 @@ export const NavigationBar: React.FC = () => {
             type="button"
             onClick={() => copy(profileData.contact.email)}
             className={`p-2.5 rounded-xl border transition-all duration-300 backdrop-blur-md shadow-sm active:scale-95 ${currentTheme.emailBtnBg} ${currentTheme.emailBtnBorder} ${currentTheme.emailBtnText}`}
-            aria-label="Copy email"
+            aria-label="Salin email"
           >
             {copied ? (
               <Check className={`w-4 h-4 ${currentTheme.emailIconColor}`} />
@@ -376,7 +376,7 @@ export const NavigationBar: React.FC = () => {
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className={`p-2.5 rounded-xl border transition-all duration-300 backdrop-blur-md shadow-sm active:scale-95 ${currentTheme.emailBtnBg} ${currentTheme.emailBtnBorder} ${currentTheme.emailBtnText}`}
-            aria-label="Open menu"
+            aria-label="Buka menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
