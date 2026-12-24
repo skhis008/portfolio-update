@@ -9,17 +9,17 @@ export interface BeachCrabHandle {
 }
 
 const CRAB_DIALOGUES = [
-  '*Click clack claw*',
-  'My claw spike is unmatched on the beach volleyball court!',
-  'Duck, do not interrupt—I am warming up for a sand volleyball serve!',
-  'Seagull up there, please be a fair volleyball referee!',
-  'Claw smash! The crab team owns the beach volleyball court today!',
-  'Duck, if the volleyball lands in the water, please pass it back here!',
-  'Walking sideways is the best style for beach volleyball!',
-  'The volleyball court is ready for today’s beach tournament!',
-  'Watch out for my mighty claw!',
-  'The beach sand is warm and soft today ~',
-  'Alif’s code is clean and rock solid!'
+  '*Klik klak capit*',
+  'Tak ada yang menandingi smash capit saya di lapangan volleyball pantai!',
+  'Bebek, jangan ganggu—saya sedang pemanasan untuk servis volleyball pasir!',
+  'Camar di atas sana, tolong jadi wasit volleyball yang adil!',
+  'Smash capit! Tim kepiting menguasai lapangan volleyball pantai hari ini!',
+  'Bebek, kalau bolanya jatuh ke air, tolong oper kembali ke sini!',
+  'Jalan menyamping adalah gaya terbaik untuk volleyball pantai!',
+  'Lapangan sudah siap untuk turnamen pantai hari ini!',
+  'Hati-hati dengan capit perkasa saya!',
+  'Pasir pantai hari ini hangat dan lembut ~',
+  'Kode Alif bersih dan kokoh seperti batu!'
 ];
 
 const createShuffledDeck = (items: string[], lastItem?: string): string[] => {
@@ -53,7 +53,7 @@ export const BeachCrab = forwardRef<BeachCrabHandle>((_props, ref) => {
       isStunnedRef.current = true;
       setIsStunned(true);
       setKnockbackDir(knockbackDirection === 'left' ? -25 : 25);
-      setCurrentQuip('OUCH! *My claw got sprained!* >_<');
+      setCurrentQuip('Aduh! *Capit saya keseleo!* >_<');
 
       setTimeout(() => {
         setKnockbackDir(0);

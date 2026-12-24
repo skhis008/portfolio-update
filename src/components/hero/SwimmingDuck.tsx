@@ -14,17 +14,17 @@ interface SwimmingDuckProps {
 }
 
 const DUCK_DIALOGUES = [
-  '♪ Quack quack, swimming in the open sea is so fun ~',
-  'The seawater feels fresh today!',
-  'I just saw the crab warming up for serves on the sand volleyball court!',
-  'When the crab plays volleyball, it spikes with its claws—sneaky but impressive, quack!',
-  'The seagull is refereeing the volleyball match from above, but watch out—it loves to swoop at the ball!',
-  'Crab! After beach volleyball practice, do not forget to dive in and swim here!',
-  'The sand volleyball court next door is buzzing with a crab tournament!',
-  'Quack! If there is a bug in the code, go talk to the rubber duck!',
-  'Swimming casually while keeping you company as you explore Alif’s portfolio ~',
-  'The waves are so calm, perfect for relaxing on the beach!',
-  'Watch out for splashes when I swim fast!'
+  '♪ Kwek kwek, berenang di laut lepas itu menyenangkan sekali ~',
+  'Air laut hari ini terasa segar!',
+  'Baru saja saya melihat si kepiting pemanasan untuk servis di lapangan volleyball pasir!',
+  'Saat bermain volleyball, si kepiting menyerang pakai capit—licik, tapi mengagumkan, kwek!',
+  'Si camar memimpin pertandingan dari atas, tapi hati-hati—dia suka menyambar bola!',
+  'Kepiting! Usai latihan volleyball pantai, jangan lupa menyelam dan berenang ke sini!',
+  'Lapangan volleyball pasir sebelah ramai sekali dengan turnamen kepiting!',
+  'Kwek! Kalau ada bug di kode, ceritakan saja pada bebek karet!',
+  'Berenang santai sambil menemani Anda menjelajahi portofolio Alif ~',
+  'Ombaknya tenang sekali, pas untuk bersantai di pantai!',
+  'Hati-hati percikan air saat saya berenang cepat!'
 ];
 
 const createShuffledDeck = (items: string[], lastItem?: string): string[] => {
@@ -388,19 +388,19 @@ export const SwimmingDuck: React.FC<SwimmingDuckProps> = ({
 
         {currentExpression === 'lifted' && (
           <motion.div className="absolute -top-7 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-[#38BDF8] text-[#0B1120] text-xs font-extrabold shadow-lg border border-[#CBD5E1] whitespace-nowrap animate-bounce">
-            QUACK!
+            KWEK!
           </motion.div>
         )}
 
         {currentExpression === 'impact' && (
           <motion.div className="absolute -top-7 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-[#7DD3FC] text-[#0B1120] text-xs font-extrabold shadow-lg border border-[#7DD3FC] whitespace-nowrap animate-pulse">
-            &gt;_&lt; OUCH!
+            &gt;_&lt; ADUH!
           </motion.div>
         )}
 
         {isWaddling && currentExpression !== 'impact' && (
           <motion.div className="absolute -top-7 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-[#38BDF8] text-[#0B1120] text-xs font-extrabold shadow-lg border border-[#7DD3FC] whitespace-nowrap">
-            BACK TO WATER!
+            KEMBALI KE AIR!
           </motion.div>
         )}
 

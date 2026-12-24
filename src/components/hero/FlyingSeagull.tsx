@@ -3,15 +3,15 @@ import { motion, useMotionValue } from 'framer-motion';
 import { useAnimationActive } from '../../hooks/useAnimationActive';
 
 const SEAGULL_DIALOGUES = [
-  'Squawk! Any fries down there?',
-  'From up here, the crab’s volleyball smash looks super fast!',
-  'The referee whistle is ready! Watch out—the volleyball might get stuck in a coconut tree!',
-  'Duck in the water, pass the crab’s volleyball back if it lands in the sea!',
-  'Beach volleyball score: Crab Team 10 - Sea Breeze 8!',
-  'Air referee report: the volleyball match is exciting and fair!',
-  'The sky is so clear for a relaxed flight over the beach ~',
-  'Today’s wind current is perfect for gliding!',
-  'Alif’s portfolio looks sharp from up here above the clouds!'
+  'Kyaaa! Ada kentang goreng di bawah sana?',
+  'Dari atas sini, smash volleyball si kepiting terlihat sangat cepat!',
+  'Peluit wasit sudah siap! Hati-hati—bolanya bisa saja nyangkut di pohon kelapa!',
+  'Bebek di air, tolong oper kembali bola si kepiting kalau jatuh ke laut!',
+  'Skor volleyball pantai: Tim Kepiting 10 - Angin Laut 8!',
+  'Laporan wasit udara: pertandingan volleyball seru dan adil!',
+  'Langitnya cerah sekali untuk terbang santai di atas pantai ~',
+  'Arus angin hari ini pas sekali untuk meluncur!',
+  'Portofolio Alif terlihat rapi dari atas sini, di atas awan!'
 ];
 
 const createShuffledDeck = (items: string[], lastItem?: string): string[] => {
