@@ -52,7 +52,7 @@ export const ProjectDetailDialog: React.FC<ProjectDetailDialogProps> = ({ projec
           <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#1E3A5F]">
             <div>
               <div className="text-sm font-mono uppercase tracking-wider text-[#38BDF8]">
-                Technical Case Study
+                Studi Kasus Teknis
               </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#F1F5F9] mt-1">
                 {project.title}

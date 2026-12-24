@@ -76,10 +76,10 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-1.5 sm:mb-2">
                 <span className="text-xs sm:text-sm font-mono font-black uppercase tracking-wider text-[#0B1120] bg-[#7DD3FC] px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md sm:rounded-lg border-2 border-[#E2E8F0]">
                   {project.category === 'fullstack'
-                    ? 'WEB, API & AI ARCHITECTURE'
+                    ? 'ARSITEKTUR WEB, API & AI'
                     : project.stack.includes('Flutter')
-                    ? 'MOBILE FLUTTER SYSTEM'
-                    : 'MOBILE PWA ARCHITECTURE'}
+                    ? 'SISTEM MOBILE FLUTTER'
+                    : 'ARSITEKTUR MOBILE PWA'}
                 </span>
                 <span className="text-xs sm:text-sm font-mono font-bold text-[#94A3B8]">
                   {project.role}
@@ -98,7 +98,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
               type="button"
               onClick={onClose}
               className="p-2 sm:p-2.5 rounded-xl sm:rounded-2xl bg-[#18253D] hover:bg-[#131C2E] border-2 border-[#E2E8F0] text-[#E2E8F0] hover:text-[#38BDF8] shadow-[2px_2px_0px_#0B1120] sm:shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 active:shadow-none transition-all cursor-pointer shrink-0"
-              aria-label="Close project story"
+              aria-label="Tutup cerita proyek"
             >
               <X className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>
@@ -137,7 +137,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
           <div className="space-y-2">
             <h4 className="text-sm sm:text-sm font-mono uppercase font-black text-[#E2E8F0] flex items-center gap-2">
               <Layers className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#94A3B8]" />
-              <span>Why I Built It</span>
+              <span>Latar Belakang Proyek</span>
             </h4>
             <p className="text-sm sm:text-lg text-[#CBD5E1] leading-relaxed bg-[#18253D] p-3.5 sm:p-5 rounded-xl sm:rounded-2xl border-2 border-[#E2E8F0]/30 font-medium">
               {project.description}
@@ -148,7 +148,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
           <div className="space-y-3">
             <h4 className="text-sm font-mono uppercase font-black text-[#E2E8F0] flex items-center gap-2">
               <Code2 className="w-4 h-4 text-[#94A3B8]" />
-              <span>How It Works</span>
+              <span>Cara Kerja Sistem</span>
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {project.architecture.map((item, idx) => (
@@ -167,10 +167,10 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
           <div className="space-y-2.5">
             <h4 className="text-sm font-mono uppercase font-black text-[#E2E8F0] flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-[#38BDF8]" />
-              <span>What Was Hard</span>
+              <span>Tantangan Pengerjaan</span>
             </h4>
             <div className="p-4 sm:p-5 rounded-2xl bg-[#1E3050] border-2 border-[#E2E8F0]/30 text-sm sm:text-base text-[#E2E8F0] leading-relaxed">
-              <p className="font-black text-[#E2E8F0] mb-1">The tricky part:</p>
+              <p className="font-black text-[#E2E8F0] mb-1">Bagian tersulit:</p>
               <p className="text-[#CBD5E1] font-medium">{project.challenges}</p>
             </div>
           </div>
@@ -178,7 +178,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
           {/* technology stack */}
           <div className="space-y-2.5">
             <h4 className="text-sm font-mono uppercase font-black text-[#E2E8F0]">
-              Tools I Used
+              Teknologi yang Digunakan
             </h4>
             <div className="flex flex-wrap gap-2">
               {project.stack.map((tech) => (
@@ -199,10 +199,10 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
               {project.isMobileApp && !project.demoUrl ? (
                 <div
                   className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#18253D] text-[#1E3A5F] text-sm font-mono font-bold border-2 border-[#38BDF8]/50 opacity-90 cursor-not-allowed"
-                  title={project.demoStatusLabel || 'Native Mobile App'}
+                  title={project.demoStatusLabel || 'Aplikasi Mobile Native'}
                 >
                   <Smartphone className="w-4 h-4 text-[#94A3B8]" />
-                  <span>{project.demoStatusLabel || 'Native Mobile App (Demo/APK on request)'}</span>
+                  <span>{project.demoStatusLabel || 'Aplikasi Mobile Native (demo/APK tersedia sesuai permintaan)'}</span>
                 </div>
               ) : project.demoUrl ? (
                 <a
@@ -212,7 +212,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#38BDF8] hover:bg-[#18253D] text-[#0B1120] text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 active:shadow-none transition-all"
                 >
                   {project.isMobileApp ? <Smartphone className="w-4 h-4" /> : <ExternalLink className="w-4 h-4" />}
-                  <span>{project.isMobileApp ? 'Open Mobile PWA' : 'Visit Live Demo'}</span>
+                  <span>{project.isMobileApp ? 'Buka Mobile PWA' : 'Kunjungi Demo Langsung'}</span>
                 </a>
               ) : null}
 
@@ -220,10 +220,10 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
               {project.isPrivateRepo ? (
                 <div
                   className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#131C2E] text-[#38BDF8] text-sm font-mono font-bold border-2 border-[#38BDF8]/40 opacity-90 cursor-not-allowed"
-                  title="Private repository"
+                  title="Repositori privat"
                 >
                   <Lock className="w-4 h-4 text-[#38BDF8]" />
-                  <span>The repo is private because of institutional copyright and data confidentiality.</span>
+                  <span>Repositori bersifat privat karena hak cipta institusi dan kerahasiaan data.</span>
                 </div>
               ) : project.githubUrl ? (
                 <a
@@ -235,7 +235,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                     <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
                   </svg>
-                  <span>Open GitHub Repository</span>
+                  <span>Buka Repositori GitHub</span>
                 </a>
               ) : null}
             </div>
@@ -245,7 +245,7 @@ export const ProjectCaseStudyModal: React.FC<ProjectCaseStudyModalProps> = ({
               onClick={onClose}
               className="px-5 py-2.5 rounded-xl bg-[#131C2E] hover:bg-[#18253D] text-[#E2E8F0] text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 active:shadow-none transition-all cursor-pointer text-center"
             >
-              Close
+              Tutup
             </button>
           </div>
         </motion.div>
