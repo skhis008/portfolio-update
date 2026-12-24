@@ -40,7 +40,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
           <span>
             {isMobile
               ? (project.stack.includes('Flutter') ? 'FLUTTER NATIVE' : 'MOBILE PWA')
-              : 'WEB PLATFORM'}
+              : 'PLATFORM WEB'}
           </span>
         </div>
       </div>
@@ -70,7 +70,7 @@ export const ProjectPreviewPlaceholder: React.FC<ProjectPreviewPlaceholderProps>
                 {project.title}
               </div>
               <p className="text-sm font-mono font-bold text-[#1E3A5F] mt-0.5">
-                Project Preview Screenshot
+                Tampilan Pratinjau Proyek
               </p>
             </div>
 

@@ -51,8 +51,8 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
               {project.category === 'fullstack'
                 ? 'WEB, API & AI'
                 : project.stack.includes('Flutter')
-                ? 'MOBILE FLUTTER'
-                : 'MOBILE PWA'}
+                ? 'APLIKASI FLUTTER'
+                : 'APLIKASI PWA'}
             </span>
           </div>
 
@@ -62,7 +62,7 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
         </div>
 
         <div className="hidden sm:block text-sm font-mono font-black text-[#E2E8F0] px-3.5 py-1.5 rounded-xl bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120]">
-          FLAGSHIP {index + 1} / {totalFlagships}
+          UNGULAN {index + 1} / {totalFlagships}
         </div>
       </div>
 
@@ -139,7 +139,7 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
                 onClick={() => onSelectProject(project)}
                 className="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#38BDF8] hover:bg-[#18253D] text-[#0B1120] text-sm sm:text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[2px_2px_0px_#0B1120] sm:shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 active:shadow-none transition-all cursor-pointer"
               >
-                <span>Case Study</span>
+                <span>Studi Kasus</span>
                 <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
               </button>
 
@@ -147,10 +147,10 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
               {project.isMobileApp && !project.demoUrl ? (
                 <div
                   className="flex items-center gap-1.5 sm:gap-2 px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-[#18253D] text-[#1E3A5F] text-sm sm:text-sm font-mono font-bold border-2 border-[#38BDF8]/50 cursor-not-allowed opacity-90"
-                  title={project.demoStatusLabel || 'Native Mobile App'}
+                  title={project.demoStatusLabel || 'Aplikasi Mobile Native'}
                 >
                   <Smartphone className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#94A3B8]" />
-                  <span>{project.demoStatusLabel || 'Native Mobile App'}</span>
+                  <span>{project.demoStatusLabel || 'Aplikasi Mobile Native'}</span>
                 </div>
               ) : project.demoUrl ? (
                 <a
@@ -160,7 +160,7 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
                   className="flex items-center gap-1.5 sm:gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#7DD3FC] hover:bg-[#7DD3FC] text-[#0B1120] text-sm sm:text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[2px_2px_0px_#0B1120] sm:shadow-[3px_3px_0px_#0B1120] hover:translate-x-0.5 hover:translate-y-0.5 active:shadow-none transition-all"
                 >
                   {project.isMobileApp ? <Smartphone className="w-3 h-3 sm:w-3.5 sm:h-3.5" /> : <ExternalLink className="w-3 h-3 sm:w-3.5 sm:h-3.5" />}
-                  <span>{project.isMobileApp ? 'Open PWA App' : 'Live Demo'}</span>
+                  <span>{project.isMobileApp ? 'Buka Aplikasi PWA' : 'Demo Langsung'}</span>
                 </a>
               ) : null}
 
@@ -168,10 +168,10 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
               {project.isPrivateRepo ? (
                 <div
                   className="flex items-center gap-1.5 sm:gap-2 px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl bg-[#131C2E] text-[#38BDF8] text-sm sm:text-sm font-mono font-bold border-2 border-[#38BDF8]/40 cursor-not-allowed opacity-90 sm:ml-auto"
-                  title={project.privateRepoReason || 'Private repository due to institutional copyright and data confidentiality'}
+                  title={project.privateRepoReason || 'Repositori privat karena hak cipta institusi dan kerahasiaan data'}
                 >
                   <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#38BDF8]" />
-                  <span>Private Repo</span>
+                  <span>Repositori Privat</span>
                 </div>
               ) : project.githubUrl ? (
                 <a
@@ -202,7 +202,7 @@ export const FlagshipSlideCard: React.FC<FlagshipSlideCardProps> = ({
 
             <div className="absolute bottom-5 right-5 px-3.5 py-1.5 rounded-xl bg-[#7DD3FC] border-2 border-[#E2E8F0] text-sm font-mono font-black text-[#0B1120] shadow-[3px_3px_0px_#0B1120] opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2 pointer-events-none">
               <Layers className="w-3.5 h-3.5" />
-              <span>View System Architecture</span>
+              <span>Lihat Arsitektur Sistem</span>
             </div>
           </div>
         </div>

@@ -11,8 +11,8 @@ interface ProjectCardProps {
 export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) => {
   const getCategoryLabel = (p: Project) => {
     if (p.category === 'fullstack') return 'Web, API & AI';
-    if (p.stack.includes('Flutter')) return 'Mobile Flutter App';
-    return 'Mobile PWA App';
+    if (p.stack.includes('Flutter')) return 'Aplikasi Flutter';
+    return 'Aplikasi PWA';
   };
 
   const categoryAccents = {
@@ -38,7 +38,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
           </span>
 
           <span className="text-sm font-mono text-[#94A3B8] group-hover:text-[#F1F5F9] flex items-center gap-1 transition-colors">
-            <span>Case Study</span>
+            <span>Studi Kasus</span>
             <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </span>
         </div>
@@ -68,7 +68,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
           ))}
           {project.stack.length > 6 && (
             <span className="text-sm font-mono px-2 py-0.5 rounded bg-[#131C2E] text-[#94A3B8] border border-[#1E3A5F]">
-              +{project.stack.length - 6} more
+              +{project.stack.length - 6} lainnya
             </span>
           )}
         </div>
@@ -80,7 +80,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
           <Layers className="w-3.5 h-3.5 text-[#38BDF8]" />
           <span className="font-mono text-sm">{project.role}</span>
         </div>
-        <span className="text-[#38BDF8] font-medium text-sm">Explore System</span>
+        <span className="text-[#38BDF8] font-medium text-sm">Jelajahi Sistem</span>
       </div>
     </TactileCard>
   );

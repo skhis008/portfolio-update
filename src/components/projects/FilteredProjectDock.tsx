@@ -28,14 +28,14 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
 
   const mobileCount = projects.filter((p) => p.category === 'mobile').length;
   const categories: { id: ProjectCategory; label: string; count: number }[] = [
-    { id: 'all', label: 'All Projects', count: projects.length },
+    { id: 'all', label: 'Semua Proyek', count: projects.length },
     {
       id: 'fullstack',
       label: 'Web, API & AI',
       count: projects.filter((p) => p.category === 'fullstack').length
     },
     ...(mobileCount > 0
-      ? [{ id: 'mobile' as ProjectCategory, label: 'Mobile Apps', count: mobileCount }]
+      ? [{ id: 'mobile' as ProjectCategory, label: 'Aplikasi Mobile', count: mobileCount }]
       : [])
   ];
 
@@ -61,7 +61,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
               INDEKS PORTOFOLIO
             </span>
             <h3 className="text-lg sm:text-2xl font-black text-white sm:text-[#E2E8F0] tracking-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)] sm:drop-shadow-none">
-              Project Exploration &amp; Engineering Results
+              Eksplorasi Proyek &amp; Hasil Rekayasa
             </h3>
           </div>
 
@@ -160,8 +160,8 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                       {project.category === 'fullstack'
                         ? 'Web, API & AI'
                         : project.stack.includes('Flutter')
-                        ? 'Mobile Flutter'
-                        : 'Mobile PWA'}
+                        ? 'Aplikasi Flutter'
+                        : 'Aplikasi PWA'}
                     </span>
                   </div>
 
@@ -169,12 +169,12 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                     {project.isPrivateRepo ? (
                       <span className="text-[10px] font-mono font-bold text-[#38BDF8] bg-[#131C2E] px-1.5 py-0.5 rounded-md border border-[#38BDF8]/40 flex items-center gap-1">
                         <Lock className="w-2.5 h-2.5" />
-                        <span>Private</span>
+                        <span>Privat</span>
                       </span>
                     ) : (
                       <span className="text-[10px] font-mono font-bold text-[#7DD3FC] bg-[#1E3050] px-1.5 py-0.5 rounded-md border border-[#7DD3FC]/40 flex items-center gap-1">
                         <ExternalLink className="w-2.5 h-2.5" />
-                        <span>Open</span>
+                        <span>Publik</span>
                       </span>
                     )}
                   </div>
@@ -278,7 +278,7 @@ export const FilteredProjectDock: React.FC<FilteredProjectDockProps> = ({
                   className="w-full sm:w-auto flex items-center justify-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-xl bg-[#38BDF8] hover:bg-[#18253D] text-[#0B1120] text-sm sm:text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[2.5px_2.5px_0px_#0B1120] sm:shadow-[3px_3px_0px_#0B1120] cursor-pointer transition-all hover:-translate-y-0.5 active:translate-y-0"
                 >
                   <BookOpen className="w-3.5 h-3.5" />
-                  <span>Open Case Study</span>
+                  <span>Buka Studi Kasus</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </button>
               </div>
