@@ -8,10 +8,10 @@ interface RebuildConstructionOverlayProps {
 }
 
 const getPhaseLabel = (progress: number): string => {
-  if (progress < 35) return 'The tide is settling';
-  if (progress < 75) return 'Smoothing the sand';
-  if (progress < 100) return 'Reshaping the shoreline';
-  return 'Beach restored';
+  if (progress < 35) return 'Air pasang sedang surut';
+  if (progress < 75) return 'Meratakan pasir';
+  if (progress < 100) return 'Membentuk ulang garis pantai';
+  return 'Pantai pulih';
 };
 
 export const RebuildConstructionOverlay: React.FC<RebuildConstructionOverlayProps> = ({
@@ -71,7 +71,7 @@ export const RebuildConstructionOverlay: React.FC<RebuildConstructionOverlayProp
               <div className="min-w-0 flex-1">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[10px] font-mono font-bold uppercase tracking-[0.16em] text-[#7DD3FC]">
-                    Restoring beach
+                    Memulihkan pantai
                   </span>
                   <span className="text-xs font-mono font-bold text-[#E2E8F0]">{progress}%</span>
                 </div>

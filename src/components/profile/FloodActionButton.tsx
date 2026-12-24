@@ -28,10 +28,10 @@ export const FloodActionButton: React.FC<FloodActionButtonProps> = ({
             type="button"
             onClick={onTriggerFlood}
             className="flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-[#38BDF8] hover:bg-[#7DD3FC] text-[#0B1120] text-sm font-mono font-bold shadow-lg shadow-[#0B1120]/20 transition-all cursor-pointer hover:scale-105 active:scale-95 group"
-            title="Sweep the profile with a high tide"
+            title="Sapu profil dengan pasang tinggi"
           >
             <Waves className="w-4 h-4 group-hover:rotate-12 transition-transform" />
-            <span>High Tide</span>
+            <span>Pasang Tinggi</span>
           </motion.button>
         )}
 
@@ -48,10 +48,10 @@ export const FloodActionButton: React.FC<FloodActionButtonProps> = ({
             className={`flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-[#38BDF8] hover:bg-[#38BDF8] text-[#0B1120] text-sm font-mono font-bold shadow-lg shadow-[#0B1120]/25 transition-all cursor-pointer hover:scale-105 active:scale-95 ${
               floodState === 'flooding' ? 'opacity-85 cursor-wait' : ''
             }`}
-            title="Restore and reshape the shoreline"
+            title="Pulihkan dan bentuk ulang garis pantai"
           >
             <Shell className="w-4 h-4" />
-            <span>Restore Beach</span>
+            <span>Pulihkan Pantai</span>
           </motion.button>
         )}
 
@@ -67,7 +67,7 @@ export const FloodActionButton: React.FC<FloodActionButtonProps> = ({
             <div className="flex items-center gap-2.5">
               <Shell className="h-4 w-4 shrink-0 text-[#7DD3FC]" />
               <div className="flex flex-1 items-center justify-between gap-3 text-xs font-mono font-bold text-[#E2E8F0] sm:text-sm">
-                <span>Restoring beach</span>
+                <span>Memulihkan pantai</span>
                 <span className="text-[#7DD3FC]">{rebuildProgress}%</span>
               </div>
             </div>
