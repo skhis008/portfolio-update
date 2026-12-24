@@ -189,8 +189,8 @@ const sectionThemes: Record<string, NavbarThemeConfig> = {
 
 const navItems = [
   { label: 'Profil', id: 'about' },
-  { label: 'Proyek', id: 'projects' },
-  { label: 'Teknologi', id: 'stack' },
+  { label: 'Projek', id: 'projects' },
+  { label: 'TechStack', id: 'stack' },
   { label: 'Aktivitas', id: 'activity' },
   { label: 'Perjalanan', id: 'journey' },
   { label: 'Kontak', id: 'contact' },

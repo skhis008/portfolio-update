@@ -17,9 +17,9 @@ import { useClipboard } from '../../hooks/useClipboard';
 import { profileData } from '../../data/portfolioData';
 
 const inquiryTopics = [
-  { id: 'web', label: 'Backend & AI', subject: 'Inquiry: Backend & AI Development' },
-  { id: 'mobile', label: 'Web Interface', subject: 'Inquiry: Modern Web Interface' },
-  { id: 'collab', label: 'Casual Discussion', subject: 'Inquiry: Collaboration & Discussion' }
+  { id: 'web', label: 'Backend & AI', subject: 'Diskusi: Pengembangan Backend & AI' },
+  { id: 'mobile', label: 'Antarmuka Web', subject: 'Diskusi: Antarmuka Web Modern' },
+  { id: 'collab', label: 'Diskusi Santai', subject: 'Diskusi: Kolaborasi & Berbagi Ide' }
 ];
 
 export const ContactSection: React.FC = () => {
@@ -53,7 +53,7 @@ export const ContactSection: React.FC = () => {
   const mailtoLink = `mailto:${profileData.contact.email}?subject=${encodeURIComponent(
     selectedTopic.subject
   )}&body=${encodeURIComponent(
-    `Hi Alif,\n\nI'd like to discuss: ${selectedTopic.label}.\n\n[Write your message here]\n\nBest regards,\n`
+    `Halo Alif,\n\nSaya ingin berdiskusi mengenai: ${selectedTopic.label}.\n\n[Tuliskan pesan Anda di sini]\n\nSalam hangat,\n`
   )}`;
 
   return (
@@ -73,21 +73,21 @@ export const ContactSection: React.FC = () => {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex w-fit items-center gap-2 rounded-lg border border-[#38BDF8]/30 bg-[#38BDF8]/10 px-3 py-1.5 text-xs font-mono font-black text-[#7DD3FC] sm:text-sm">
                 <MessageSquare className="h-3.5 w-3.5" />
-                <span>CONTACT</span>
+                <span>KONTAK</span>
               </div>
 
               <div className="flex items-center gap-2 rounded-lg border border-[#24324D] bg-[#0B1120] px-2.5 py-1 text-[11px] font-mono font-bold text-[#CBD5E1] sm:px-3 sm:text-xs">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
-                <span>OPEN TO COLLABORATION</span>
+                <span>TERBUKA UNTUK KOLABORASI</span>
               </div>
             </div>
 
             <div className="space-y-2.5">
               <h2 className="max-w-3xl text-3xl font-black leading-[1.08] tracking-tight text-[#F8FAFC] sm:text-5xl lg:text-6xl">
-                Let's Build Something <span className="text-[#7DD3FC]">Together</span>
+                Mari Membangun Sesuatu <span className="text-[#7DD3FC]">Bersama</span>
               </h2>
               <p className="max-w-2xl text-sm font-medium leading-relaxed text-[#CBD5E1] sm:text-lg">
-                Have a project in mind, or just want to talk about web, AI, or security? Pick a topic and send me a note.
+                Memiliki rencana proyek, atau sekadar ingin berdiskusi seputar web, AI, maupun keamanan? Pilih topik yang sesuai dan kirimkan pesan kepada saya.
               </p>
             </div>
           </div>
@@ -102,7 +102,7 @@ export const ContactSection: React.FC = () => {
             >
               <div className="space-y-3.5">
                 <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#94A3B8] sm:text-sm">
-                  Choose a Discussion Topic
+                  Pilih Topik Diskusi
                 </div>
 
                 <div className="flex flex-wrap gap-2">
@@ -137,7 +137,7 @@ export const ContactSection: React.FC = () => {
                       <a
                         href={mailtoLink}
                         className="mt-1 block break-all font-mono text-xs font-bold leading-relaxed text-[#E2E8F0] transition-colors hover:text-[#7DD3FC] sm:text-sm"
-                        title="Send email"
+                        title="Kirim email"
                       >
                         {profileData.contact.email}
                       </a>
@@ -146,8 +146,8 @@ export const ContactSection: React.FC = () => {
                       type="button"
                       onClick={() => copy(profileData.contact.email)}
                       className="shrink-0 rounded-lg border border-[#24324D] bg-[#0B1120] p-2 text-[#94A3B8] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] cursor-pointer"
-                      title="Copy email address"
-                      aria-label="Copy email address"
+                      title="Salin alamat email"
+                      aria-label="Salin alamat email"
                     >
                       {copied ? (
                         <Check className="h-4 w-4 text-[#7DD3FC]" />
@@ -162,14 +162,14 @@ export const ContactSection: React.FC = () => {
                     className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border-2 border-[#38BDF8] bg-[#38BDF8] px-4 py-2.5 text-sm font-mono font-black text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:px-5 sm:py-3 lg:w-auto"
                   >
                     <Send className="h-4 w-4 shrink-0" />
-                    <span>Send Email</span>
+                    <span>Kirim Email</span>
                   </a>
                 </div>
 
                 {copied && (
                   <div className="flex items-center gap-1.5 text-xs font-mono font-bold text-[#7DD3FC] sm:text-sm">
                     <Check className="h-3.5 w-3.5" />
-                    <span>Email copied to clipboard!</span>
+                    <span>Alamat email berhasil disalin!</span>
                   </div>
                 )}
               </div>
@@ -197,7 +197,7 @@ export const ContactSection: React.FC = () => {
                     <div className="flex items-center justify-between gap-3 rounded-xl border border-[#24324D] bg-[#101B2C] p-3 sm:p-4">
                       <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#94A3B8] sm:text-sm">
                         <Clock className="h-4 w-4 text-[#7DD3FC]" />
-                        <span>Local Time (WIB)</span>
+                        <span>Waktu Lokal (WIB)</span>
                       </div>
                       <span className="text-sm font-mono font-black tabular-nums text-[#E2E8F0] sm:text-lg">
                         {currentTime || '16:00:00'}
@@ -206,21 +206,21 @@ export const ContactSection: React.FC = () => {
 
                     <div className="flex items-center gap-2 px-1 text-xs font-mono text-[#94A3B8] sm:text-sm">
                       <MapPin className="h-4 w-4 shrink-0 text-[#7DD3FC]" />
-                      <span>Indonesia • Remote &amp; Hybrid Ready</span>
+                      <span>Indonesia • Siap Kerja Remote &amp; Hibrida</span>
                     </div>
                   </div>
 
                   <div className="space-y-2.5 border-t border-[#24324D] pt-3">
                     <div className="flex items-center justify-between gap-3">
                       <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#94A3B8] sm:text-xs">
-                        Socials &amp; Profile
+                        Sosial &amp; Profil
                       </span>
                       <button
                         type="button"
                         onClick={() => setIsFlipped(true)}
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-[#7DD3FC] transition-colors hover:text-[#E2E8F0] cursor-pointer sm:text-sm"
                       >
-                        <span>A Note From Me</span>
+                        <span>Catatan Singkat</span>
                         <RotateCw className="h-3 w-3" />
                       </button>
                     </div>
@@ -269,10 +269,10 @@ export const ContactSection: React.FC = () => {
                   <div className="space-y-2">
                     <span className="flex items-center gap-1.5 text-xs font-mono font-black uppercase text-[#7DD3FC] sm:text-sm">
                       <Sparkles className="h-3.5 w-3.5" />
-                      <span>A Quick Note</span>
+                      <span>Catatan Singkat</span>
                     </span>
                     <p className="text-xs font-medium leading-relaxed text-[#CBD5E1] sm:text-sm">
-                      Thanks for scrolling all the way down. If you want to talk about a project, swap ideas, or just say hello, my inbox is open.
+                      Terima kasih telah meluangkan waktu hingga akhir halaman ini. Apabila Anda ingin berdiskusi mengenai proyek, bertukar ide, atau sekadar menyapa, silakan hubungi saya melalui email.
                     </p>
                   </div>
 
@@ -282,7 +282,7 @@ export const ContactSection: React.FC = () => {
                     className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#38BDF8]/40 bg-[#101B2C] px-3 py-2 text-xs font-mono font-black text-[#E2E8F0] transition-colors hover:border-[#38BDF8] hover:text-[#7DD3FC] cursor-pointer sm:text-sm"
                   >
                     <RotateCw className="h-3 w-3" />
-                    <span>Back to Contact</span>
+                    <span>Kembali ke Kontak</span>
                   </button>
                 </div>
               </motion.div>
@@ -303,18 +303,18 @@ export const ContactSection: React.FC = () => {
               <span className="hidden text-[#64748B] sm:inline">•</span>
             </div>
             <span className="text-xs font-normal text-[#94A3B8] sm:text-sm sm:font-bold">
-              Fullstack &amp; AI Engineer • Cyber Security
+              Fullstack Developer &amp; AI Engineer
             </span>
           </div>
 
           <div className="flex w-full items-center justify-center gap-3 sm:w-auto sm:gap-4">
-            <span className="hidden text-[#64748B] md:inline">Built with React, Vite &amp; Tailwind CSS</span>
+            <span className="hidden text-[#64748B] md:inline">Dibuat dengan React, Vite &amp; Tailwind CSS</span>
             <button
               type="button"
               onClick={scrollToTop}
               className="flex items-center justify-center gap-1.5 rounded-xl border border-[#24324D] bg-[#101B2C] px-3 py-1.5 text-xs font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#38BDF8]/60 hover:text-[#7DD3FC] cursor-pointer sm:text-sm"
             >
-              <span>Back to Top</span>
+              <span>Kembali ke Atas</span>
               <ArrowUp className="h-3.5 w-3.5" />
             </button>
           </div>

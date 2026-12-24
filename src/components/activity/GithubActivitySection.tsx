@@ -9,7 +9,7 @@ import { profileData } from '../../data/portfolioData';
 const formatIndonesianDateShort = (dateString: string): string => {
   const date = new Date(dateString);
   if (isNaN(date.getTime())) return dateString;
-  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agt', 'Sep', 'Okt', 'Nov', 'Des'];
   return `${date.getDate()} ${months[date.getMonth()]} ${date.getFullYear()}`;
 };
 
@@ -24,7 +24,7 @@ export const GithubActivitySection: React.FC = () => {
   const { data, loading, error, selectedYear, setSelectedYear, stats } = useGithubContributions(username, isNearViewport);
 
   const formatYearLabel = (yearKey: string): string => {
-    if (yearKey === 'lastYear') return 'Last 12 Months';
+    if (yearKey === 'lastYear') return '12 Bulan Terakhir';
     return yearKey;
   };
 
@@ -41,15 +41,15 @@ export const GithubActivitySection: React.FC = () => {
         >
           <div className="max-w-2xl">
             <span className="text-sm font-mono font-bold uppercase tracking-[0.25em] text-[#38BDF8] block mb-2">
-              GITHUB ACTIVITY
+              AKTIVITAS GITHUB
             </span>
             <h2 className="text-3xl sm:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
-              Contributions &amp; Coding Activity
+              Kontribusi &amp; Aktivitas Koding
             </h2>
           </div>
 
           <p className="max-w-md text-sm font-medium text-[#CBD5E1] leading-relaxed">
-            A living log of what I have been building, fixing, and learning on GitHub.
+            Catatan langsung dari proyek yang sedang saya bangun, perbaiki, dan pelajari di GitHub.
           </p>
         </motion.div>
 
@@ -75,7 +75,7 @@ export const GithubActivitySection: React.FC = () => {
               </a>
 
               <span className="rounded-xl border border-[#24324D] bg-[#131C2E] px-2.5 py-1.5 text-sm font-mono font-bold text-[#7DD3FC] sm:px-3 sm:py-1.5">
-                {stats.totalContributions.toLocaleString('en-US')} Contributions
+                {stats.totalContributions.toLocaleString('id-ID')} Kontribusi
               </span>
             </div>
 
@@ -106,7 +106,7 @@ export const GithubActivitySection: React.FC = () => {
             {error ? (
               <div className="p-6 rounded-2xl bg-[#131C2E] border border-[#1E3050] text-center">
                 <p className="text-base text-[#38BDF8] font-medium">
-                  Failed to load data from the GitHub API: {error}
+                  Gagal memuat data dari API GitHub: {error}
                 </p>
                 <button
                   type="button"
@@ -114,7 +114,7 @@ export const GithubActivitySection: React.FC = () => {
                   className="mt-3 inline-flex items-center gap-2 rounded-xl border border-[#38BDF8] bg-[#38BDF8] px-4 py-2 text-sm font-mono font-bold text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
-                  <span>Try Again</span>
+                  <span>Coba Lagi</span>
                 </button>
               </div>
             ) : (
@@ -130,39 +130,39 @@ export const GithubActivitySection: React.FC = () => {
             <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <GitCommit className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#94A3B8]" />
-                <span>TOTAL CONTRIBUTIONS</span>
+                <span>TOTAL KONTRIBUSI</span>
               </div>
               <div className="text-lg sm:text-xl font-black text-[#E2E8F0] mt-1 sm:mt-1.5">
-                {stats.totalContributions.toLocaleString('en-US')}
+                {stats.totalContributions.toLocaleString('id-ID')}
               </div>
               <span className="text-xs sm:text-sm text-[#94A3B8] font-mono mt-0.5 block truncate">
-                period {formatYearLabel(selectedYear)}
+                periode {formatYearLabel(selectedYear)}
               </span>
             </div>
 
             <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#7DD3FC]" />
-                <span>BEST DAY</span>
+                <span>HARI TERPRODUKTIF</span>
               </div>
               <div className="text-xl sm:text-2xl font-black text-[#E2E8F0] mt-1.5 sm:mt-2 truncate">
-                {stats.maxDay ? `${stats.maxDay.count} commits` : '-'}
+                {stats.maxDay ? `${stats.maxDay.count} commit` : '-'}
               </div>
               <span className="text-xs sm:text-sm text-[#94A3B8] font-mono mt-0.5 block truncate">
-                {stats.maxDay ? formatIndonesianDateShort(stats.maxDay.date) : 'No data'}
+                {stats.maxDay ? formatIndonesianDateShort(stats.maxDay.date) : 'Belum ada data'}
               </span>
             </div>
 
             <div className="rounded-xl border border-[#24324D] bg-[#131C2E] p-2.5 sm:rounded-2xl sm:p-3">
               <div className="flex items-center gap-1.5 sm:gap-2 text-[#38BDF8] text-xs sm:text-sm font-mono font-bold">
                 <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#7DD3FC]" />
-                <span>PRODUCTIVE DAYS</span>
+                <span>HARI AKTIF</span>
               </div>
               <div className="text-lg sm:text-xl font-black text-[#E2E8F0] mt-1 sm:mt-1.5">
-                {stats.activeDaysCount} Days
+                {stats.activeDaysCount} Hari
               </div>
               <span className="text-xs sm:text-sm text-[#94A3B8] font-mono mt-0.5 block truncate">
-                avg {stats.averagePerActiveDay} / day
+                rata-rata {stats.averagePerActiveDay} / hari
               </span>
             </div>
 
@@ -173,13 +173,13 @@ export const GithubActivitySection: React.FC = () => {
               className="group flex flex-col justify-between rounded-xl border border-[#7DD3FC]/70 bg-[#38BDF8] p-2.5 text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer sm:rounded-2xl sm:p-3"
             >
               <div className="flex items-center justify-between text-xs sm:text-sm font-mono font-bold text-[#0B1120]/70">
-                <span>GITHUB PROFILE</span>
+                <span>PROFIL GITHUB</span>
                 <ExternalLink className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </div>
               <div className="mt-1.5 sm:mt-2">
                 <div className="text-base sm:text-lg font-black text-[#0B1120] truncate">@{username}</div>
                 <span className="mt-0.5 block truncate text-xs font-mono text-[#0B1120]/70 sm:text-sm">
-                  Open repository history &rarr;
+                  Buka riwayat repositori &rarr;
                 </span>
               </div>
             </a>

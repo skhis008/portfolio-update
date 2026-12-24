@@ -111,15 +111,15 @@ export const JourneyTimeline: React.FC = () => {
         >
           <div className="flex items-center gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-xl bg-[#7DD3FC] text-[#0B1120] text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[2px_2px_0px_#0B1120] sm:shadow-[3px_3px_0px_#0B1120] w-fit">
             <Compass className="w-3.5 h-3.5" />
-            <span>MY JOURNEY</span>
+            <span>PERJALANAN SAYA</span>
           </div>
 
           <div className="space-y-1 sm:space-y-1.5">
             <h2 className="text-2xl sm:text-5xl lg:text-6xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
-              How I Got Here
+              Bagaimana Saya Sampai di Sini
             </h2>
             <p className="text-sm sm:text-lg font-medium text-[#CBD5E1] max-w-2xl leading-relaxed">
-               From writing my first HTML code in high school to building fullstack apps at UDINUS.
+              Dari menulis baris HTML pertama di bangku SMK hingga membangun website fullstack di UDINUS.
             </p>
           </div>
         </motion.div>
@@ -200,7 +200,7 @@ export const JourneyTimeline: React.FC = () => {
                   {item.highlights && item.highlights.length > 0 && (
                     <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-[#18253D]/80 border border-[#E2E8F0]/20 sm:border-2 sm:border-[#E2E8F0]/15 space-y-1.5 sm:space-y-2">
                       <div className="text-xs sm:text-sm font-mono font-black uppercase tracking-wider text-[#CBD5E1]">
-                        Key Points &amp; Specializations
+                        Poin Utama &amp; Fokus
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2">
                         {item.highlights.map((hl, hIdx) => (

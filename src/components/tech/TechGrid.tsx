@@ -59,23 +59,23 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
         {/* header */}
         <div className="space-y-3 pb-6 border-b-2 border-[#E2E8F0]/15">
           <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-[#7DD3FC] text-[#0B1120] text-sm font-mono font-black border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] w-fit">
-            <span>TECH STACK</span>
+            <span>TECHSTACK</span>
           </div>
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#E2E8F0] tracking-tight leading-[1.08]">
-                Tools I Work With
+                TechStack yang Saya Gunakan
               </h2>
               <p className="text-sm sm:text-base font-medium text-[#CBD5E1] mt-1.5 max-w-2xl leading-relaxed">
-                These are the tools I reach for most often when I am building web apps, APIs, and AI features.
+                Kumpulan perangkat dan bahasa pemrograman yang paling sering saya andalkan saat membangun aplikasi web, API, dan fitur AI.
               </p>
             </div>
 
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-[#131C2E] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] shrink-0 self-start lg:self-auto">
               <Layers className="w-4 h-4 text-[#94A3B8]" />
               <span className="text-sm font-mono font-bold text-[#E2E8F0]">
-                {techStackData.length} Tools & Frameworks
+                {techStackData.length} Alat &amp; Framework
               </span>
             </div>
           </div>
@@ -92,10 +92,10 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
         {/* architecture layer cards */}
         <div className="mt-5 sm:mt-6 space-y-2">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-sm sm:text-sm font-mono font-bold text-[#94A3B8] uppercase tracking-wider pb-1 sm:pb-0">
-            <span>How the Pieces Fit Together</span>
+            <span>Bagaimana Setiap Bagian Saling Terhubung</span>
             <span className="text-xs sm:text-sm text-[#94A3B8]">
-              <span className="sm:hidden">Tap a card or icon to see where I use it</span>
-              <span className="hidden sm:inline">Click a card or icon to see where I use it</span>
+              <span className="sm:hidden">Ketuk kartu atau ikon untuk melihat penggunaannya</span>
+              <span className="hidden sm:inline">Klik kartu atau ikon untuk melihat penggunaannya</span>
             </span>
           </div>
 
@@ -104,9 +104,9 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
             <PipelineNodeLayer
               layerId="client"
               stepNumber="01"
-              title="Client, Web & Mobile"
-              subtitle="UI &amp; App"
-              roleDescription="Modern web and mobile interface development, API integration, and responsive experiences."
+              title="Klien, Web & Mobile"
+              subtitle="Antarmuka & Aplikasi"
+              roleDescription="Pengembangan tampilan web dan mobile modern, integrasi API, serta pengalaman pengguna yang responsif."
               techItems={clientTech}
               activeDomain={activeDomain}
               selectedTech={selectedTech}
@@ -121,7 +121,7 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
               stepNumber="02"
               title="Backend"
               subtitle="Server & API"
-              roleDescription="Server development, REST APIs, and backend integration with Go, Rust, Bun, and FastAPI."
+              roleDescription="Pengembangan server, REST API, dan layanan backend menggunakan Go, Rust, Bun, serta FastAPI."
               techItems={backendTech}
               activeDomain={activeDomain}
               selectedTech={selectedTech}
@@ -135,8 +135,8 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
               layerId="database"
               stepNumber="03"
               title="Database"
-              subtitle="Data & Storage"
-              roleDescription="Relational, document, and managed cloud database management."
+              subtitle="Data & Penyimpanan"
+              roleDescription="Pengelolaan basis data relasional, berbasis dokumen, serta layanan cloud terkelola."
               techItems={databaseTech}
               activeDomain={activeDomain}
               selectedTech={selectedTech}
@@ -150,8 +150,8 @@ export const TechGrid: React.FC<TechGridProps> = ({ onOpenProject }) => {
               layerId="devops"
               stepNumber="04"
               title="DevOps & Tools"
-              subtitle="Environment"
-              roleDescription="Linux operating systems, Docker containers, and deployment."
+              subtitle="Lingkungan Kerja"
+              roleDescription="Sistem operasi Linux, kontainerisasi Docker, kontrol versi, dan proses deployment."
               techItems={devopsTech}
               activeDomain={activeDomain}
               selectedTech={selectedTech}

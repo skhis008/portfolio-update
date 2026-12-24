@@ -85,14 +85,14 @@ const layerDetailsMap: Record<
   }
 > = {
   client: {
-    title: 'Frontend & Web Client',
+    title: 'Frontend & Klien Web',
     subtitle: 'Next.js, Nuxt.js, Flutter & React',
     description:
-      'Modern web and mobile interface development using Next.js, Nuxt.js, Flutter, SvelteKit, Vue, React, TypeScript, and Tailwind CSS, focused on interactivity, component composition, and responsive performance.',
+      'Pengembangan antarmuka web dan mobile modern menggunakan Next.js, Nuxt.js, Flutter, SvelteKit, Vue, React, TypeScript, dan Tailwind CSS, dengan fokus pada interaktivitas, komponen yang rapi, serta performa responsif.',
     guarantees: [
-      'Type-safe props & contracts',
-      'Modern component composition',
-      'Responsive and accessible design',
+      'Kontrak tipe data yang aman',
+      'Komposisi komponen modern',
+      'Desain responsif dan mudah diakses'
     ],
     role: 'Frontend Engineering'
   },
@@ -100,37 +100,37 @@ const layerDetailsMap: Record<
     title: 'Backend & Server',
     subtitle: 'Server & API',
     description:
-      'Backend service development with Go, Rust, Bun, Gin, Laravel, and FastAPI for structured APIs, AI integration, data validation, and clear service communication.',
+      'Pengembangan layanan backend menggunakan Go, Rust, Bun, Gin, Laravel, dan FastAPI untuk kebutuhan API yang terstruktur, integrasi AI, validasi data, serta komunikasi antar layanan yang jelas.',
     guarantees: [
-      'Structured API contracts',
+      'Kontrak API yang terstruktur',
       'Integrasi layanan AI',
-      'Domain separation and data validation',
+      'Pemisahan domain dan validasi data'
     ],
     role: 'Backend Engineering'
   },
   database: {
-    title: 'Database & Storage',
-    subtitle: 'Relational & NoSQL',
+    title: 'Database & Penyimpanan',
+    subtitle: 'Relasional & NoSQL',
     description:
-      'Managing PostgreSQL, MySQL, MongoDB, NeonDB, and Supabase databases for relational, document, and managed cloud database needs.',
+      'Pengelolaan basis data PostgreSQL, MySQL, MongoDB, NeonDB, dan Supabase untuk memenuhi kebutuhan penyimpanan relasional, berbasis dokumen, maupun layanan cloud terkelola.',
     guarantees: [
-      'Relational & document data',
-      'Managed database connections',
-      'Indexed and optimized queries',
+      'Data relasional & dokumen',
+      'Koneksi database terkelola',
+      'Kueri terindeks dan teroptimasi'
     ],
-    role: 'Database & Storage'
+    role: 'Database & Penyimpanan'
   },
   devops: {
-    title: 'DevOps & Work Environment',
+    title: 'DevOps & Lingkungan Kerja',
     subtitle: 'Linux & Deployment',
     description:
-      'Development workflows built on Linux, application isolation with Docker, code management with Git, and Vercel edge hosting.',
+      'Alur kerja pengembangan yang dibangun di atas Linux, isolasi aplikasi menggunakan Docker, pengelolaan kode melalui Git, serta hosting edge di Vercel.',
     guarantees: [
-      'Docker container environments',
-      'Git branching & version control',
-      'Unix terminal automation',
+      'Lingkungan container Docker',
+      'Branching Git & kontrol versi',
+      'Otomatisasi terminal Unix'
     ],
-    role: 'DevOps & Tools'
+    role: 'DevOps & Perangkat Kerja'
   }
 };
 
@@ -162,69 +162,69 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-xl sm:text-3xl font-black text-[#E2E8F0] tracking-tight">
-                  Cyber Security
+                  Keamanan Siber
                 </span>
                 <span className="text-sm font-mono font-bold px-2.5 py-0.5 rounded-lg bg-[#131C2E] text-[#38BDF8] border border-[#38BDF8]">
-                  COMING SOON
+                  SEGERA HADIR
                 </span>
               </div>
 
               <div className="text-sm font-mono text-[#38BDF8] font-bold mt-0.5">
-                Cyber Security Research & Exploration
+                Riset &amp; Eksplorasi Keamanan Siber
               </div>
             </div>
           </div>
 
           <div className="px-3.5 py-1.5 rounded-xl bg-[#131C2E] border border-[#38BDF8] text-sm font-mono font-bold text-[#38BDF8] self-start sm:self-auto flex items-center gap-1.5">
             <Activity className="w-3.5 h-3.5" />
-            <span>Preparation Stage</span>
+            <span>Tahap Persiapan</span>
           </div>
         </div>
 
         {/* security exploration description */}
         <div className="space-y-2">
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#94A3B8]">
-            Exploration Focus
+            Fokus Eksplorasi
           </div>
           <p className="text-sm sm:text-base text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
-            Cyber security areas in preparation include Web Application Security (OWASP Top 10), Network Traffic Analysis, Capture The Flag (CTF), and Linux System Security.
+            Bidang keamanan siber yang sedang dipersiapkan meliputi keamanan aplikasi web (OWASP Top 10), analisis lalu lintas jaringan, Capture The Flag (CTF), serta keamanan sistem Linux.
           </p>
         </div>
 
         {/* security toolkit cards */}
         <div className="space-y-2 pt-1">
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
-            Prepared Domains
+            Domain yang Dipersiapkan
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Lock className="w-4 h-4 text-[#38BDF8]" />
-                <span>Web App Security</span>
+                <span>Keamanan Aplikasi Web</span>
               </div>
               <p className="text-sm text-[#CBD5E1] font-medium">
-                Vulnerability testing, XSS/SQLi prevention, and authentication audits.
+                Pengujian celah keamanan, pencegahan XSS/SQLi, serta audit autentikasi.
               </p>
             </div>
 
             <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Terminal className="w-4 h-4 text-[#94A3B8]" />
-                <span>Network Analysis</span>
+                <span>Analisis Jaringan</span>
               </div>
               <p className="text-sm text-[#CBD5E1] font-medium">
-                Port scanning, network packet inspection, and firewalls.
+                Pemindaian port, inspeksi paket jaringan, dan pengelolaan firewall.
               </p>
             </div>
 
             <div className="p-3 rounded-2xl bg-[#18253D] border-2 border-[#E2E8F0] shadow-[3px_3px_0px_#0B1120] space-y-1">
               <div className="flex items-center gap-2 text-sm font-mono font-black text-[#E2E8F0]">
                 <Activity className="w-4 h-4 text-[#7DD3FC]" />
-                <span>Linux Security</span>
+                <span>Keamanan Linux</span>
               </div>
               <p className="text-sm text-[#CBD5E1] font-medium">
-                System permission hardening, SSH management, and process isolation.
+                Penguatan izin sistem, pengelolaan SSH, serta isolasi proses.
               </p>
             </div>
           </div>
@@ -273,7 +273,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
               </div>
 
               <div className="text-sm font-mono text-[#38BDF8] font-bold mt-0.5">
-                Category: {layerInfo.title}
+                Kategori: {layerInfo.title}
               </div>
             </div>
           </div>
@@ -283,14 +283,14 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
             onClick={onClearTechSelection}
             className="self-start sm:self-auto px-3.5 py-1.5 rounded-xl bg-[#1E3050] hover:bg-[#1E3A5F] text-sm font-mono font-bold text-[#E2E8F0] border border-[#E2E8F0] transition-colors cursor-pointer"
           >
-            &larr; View Category Details
+            &larr; Lihat Detail Kategori
           </button>
         </div>
 
         {/* usage context */}
         <div className="space-y-2">
           <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#94A3B8]">
-            Usage
+            Penggunaan
           </div>
           <p className="text-sm sm:text-base text-[#CBD5E1] font-medium leading-relaxed bg-[#18253D]/60 p-4 rounded-2xl border border-[#E2E8F0]/20">
             {selectedTech.usageContext}
@@ -301,10 +301,10 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
         <div className="space-y-2 pt-1">
           <div className="flex items-center justify-between">
             <span className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
-              Used in Projects
+              Digunakan pada Proyek
             </span>
             <span className="text-sm font-mono text-[#94A3B8]">
-              {relatedProjects.length} Related Projects
+              {relatedProjects.length} Proyek Terkait
             </span>
           </div>
 
@@ -317,7 +317,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
               >
                 <div>
                   <div className="flex items-center justify-between text-xs font-mono font-bold text-[#94A3B8] uppercase pb-1">
-                    <span>{proj.category === 'fullstack' ? 'Web, API & AI' : 'Mobile App'}</span>
+                    <span>{proj.category === 'fullstack' ? 'Web, API & AI' : 'Aplikasi Mobile'}</span>
                     <ArrowUpRight className="w-3.5 h-3.5 text-[#E2E8F0] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
 
@@ -353,7 +353,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
         <div>
           <div className="flex items-center gap-2">
             <span className="px-2.5 py-1 rounded-xl bg-[#38BDF8] text-[#0B1120] text-sm font-mono font-black border border-[#E2E8F0]">
-              CATEGORY DETAILS
+              DETAIL KATEGORI
             </span>
             <span className="text-sm font-mono font-bold text-[#94A3B8] uppercase">
               {layerInfo.role}
@@ -376,7 +376,7 @@ export const PipelineInspector: React.FC<PipelineInspectorProps> = ({
       {/* engineering focus */}
       <div className="space-y-2.5 pt-1">
         <div className="text-sm font-mono font-bold uppercase tracking-wider text-[#1E3A5F]">
-          Core Focus
+          Fokus Utama
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
