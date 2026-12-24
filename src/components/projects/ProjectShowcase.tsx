@@ -37,8 +37,8 @@ const ProjectSlide: React.FC<ProjectSlideProps> = ({
     project.category === 'fullstack'
       ? 'Web, API & AI'
       : project.stack.includes('Flutter')
-      ? 'Mobile Flutter'
-      : 'Mobile PWA';
+      ? 'Aplikasi Flutter'
+      : 'Aplikasi PWA';
 
   return (
     <article className="w-full shrink-0 px-1 sm:px-2">
@@ -104,17 +104,17 @@ const ProjectSlide: React.FC<ProjectSlideProps> = ({
               onClick={() => onSelectProject(project)}
               className="inline-flex items-center gap-2 rounded-xl border-2 border-[#38BDF8] bg-[#38BDF8] px-4 py-2.5 text-sm font-mono font-black text-[#0B1120] transition-colors hover:bg-[#7DD3FC] cursor-pointer"
             >
-              <span>Read the Story</span>
+              <span>Baca Ceritanya</span>
               <ArrowUpRight className="h-4 w-4" />
             </button>
 
             {project.isMobileApp && !project.demoUrl ? (
               <div
                 className="inline-flex items-center gap-2 rounded-xl border border-[#24324D] bg-[#18253D] px-3 py-2 text-sm font-mono font-bold text-[#94A3B8]"
-                title={project.demoStatusLabel || 'Native Mobile App'}
+                title={project.demoStatusLabel || 'Aplikasi Mobile Native'}
               >
                 <Smartphone className="h-4 w-4 text-[#7DD3FC]" />
-                <span>{project.demoStatusLabel || 'Native Mobile App'}</span>
+                <span>{project.demoStatusLabel || 'Aplikasi Mobile Native'}</span>
               </div>
             ) : project.demoUrl ? (
               <a
@@ -124,17 +124,17 @@ const ProjectSlide: React.FC<ProjectSlideProps> = ({
                 className="inline-flex items-center gap-2 rounded-xl border border-[#7DD3FC]/40 bg-[#18253D] px-3 py-2 text-sm font-mono font-bold text-[#E2E8F0] transition-colors hover:border-[#7DD3FC] hover:text-[#7DD3FC]"
               >
                 {project.isMobileApp ? <Smartphone className="h-4 w-4" /> : <ExternalLink className="h-4 w-4" />}
-                <span>{project.isMobileApp ? 'Open PWA App' : 'Live Demo'}</span>
+                <span>{project.isMobileApp ? 'Buka Aplikasi PWA' : 'Demo Langsung'}</span>
               </a>
             ) : null}
 
             {project.isPrivateRepo ? (
               <div
                 className="inline-flex items-center gap-2 rounded-xl border border-[#38BDF8]/30 bg-[#0B1120] px-3 py-2 text-sm font-mono font-bold text-[#7DD3FC] sm:ml-auto"
-                title={project.privateRepoReason || 'Private repository'}
+                title={project.privateRepoReason || 'Repositori privat'}
               >
                 <Lock className="h-4 w-4" />
-                <span>Private Repo</span>
+                <span>Repositori Privat</span>
               </div>
             ) : project.githubUrl ? (
               <a
@@ -156,7 +156,7 @@ const ProjectSlide: React.FC<ProjectSlideProps> = ({
           type="button"
           onClick={() => onSelectProject(project)}
           className="group relative order-1 overflow-hidden rounded-2xl border border-[#24324D] bg-[#0B1120] text-left lg:order-2 lg:col-span-5"
-          aria-label={`Read the story behind ${project.title}`}
+          aria-label={`Baca cerita di balik ${project.title}`}
         >
           <ProjectPreviewPlaceholder
             project={project}
@@ -166,7 +166,7 @@ const ProjectSlide: React.FC<ProjectSlideProps> = ({
           <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-gradient-to-t from-[#0B1120] via-[#0B1120]/80 to-transparent p-4 pt-10 sm:p-5 sm:pt-12">
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[#CBD5E1] sm:text-sm">
               <Layers className="h-3.5 w-3.5 text-[#7DD3FC]" />
-              <span>See what went into it</span>
+              <span>Lihat detail pengerjaannya</span>
             </span>
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#38BDF8]/40 bg-[#38BDF8]/10 text-[#7DD3FC] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
               <ArrowUpRight className="h-4 w-4" />
@@ -193,10 +193,10 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
   const activeProject = onOpenProject ? null : localActiveProject;
 
   const categories: { id: ProjectCategory; label: string }[] = [
-    { id: 'all', label: 'All Projects' },
+    { id: 'all', label: 'Semua Proyek' },
     { id: 'fullstack', label: 'Web, API & AI' },
     ...(projectsData.some((project) => project.category === 'mobile')
-      ? [{ id: 'mobile' as ProjectCategory, label: 'Mobile' }]
+      ? [{ id: 'mobile' as ProjectCategory, label: 'Aplikasi Mobile' }]
       : [])
   ];
 
@@ -221,17 +221,17 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
         >
           <div className="max-w-2xl">
             <h2 className="text-3xl font-black leading-[1.08] tracking-tight text-[#F8FAFC] sm:text-5xl lg:text-6xl">
-              Things I've Built
+              Karya yang Saya Bangun
             </h2>
             <p className="mt-2 max-w-xl text-sm font-medium leading-relaxed text-[#CBD5E1] sm:text-base">
-              A few projects where I explored backend systems, AI, and interfaces and tried to make the details hold up.
+              Beberapa proyek yang mengeksplorasi sistem backend, AI, dan antarmuka, dengan perhatian pada setiap detail.
             </p>
           </div>
 
           <div className="flex items-center gap-2 self-start rounded-xl border border-[#24324D] bg-[#101B2C] px-3.5 py-2 sm:self-auto">
             <Layers className="h-4 w-4 text-[#7DD3FC]" />
             <span className="text-xs font-mono font-bold text-[#E2E8F0] sm:text-sm">
-              {filteredProjects.length} Project
+              {filteredProjects.length} Proyek
             </span>
           </div>
         </motion.div>
@@ -277,13 +277,13 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
         </div>
 
         <div className="mt-6 flex flex-col-reverse items-center justify-between gap-4 sm:flex-row">
-          <div className="flex items-center gap-2" aria-label="Select project">
+          <div className="flex items-center gap-2" aria-label="Pilih proyek">
             {filteredProjects.map((project, index) => (
               <button
                 key={project.id}
                 type="button"
                 onClick={() => setActiveIndex(index)}
-                aria-label={`Show ${project.title}`}
+                aria-label={`Tampilkan ${project.title}`}
                 aria-current={safeIndex === index}
                 className={`h-2.5 rounded-full border transition-all cursor-pointer ${
                   safeIndex === index
@@ -300,7 +300,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
               onClick={() => goTo(safeIndex - 1)}
               disabled={filteredProjects.length < 2}
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#24324D] bg-[#101B2C] text-[#CBD5E1] transition-colors hover:border-[#38BDF8] hover:text-[#7DD3FC] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
-              aria-label="Previous project"
+              aria-label="Proyek sebelumnya"
             >
               <ArrowLeft className="h-4 w-4" />
             </button>
@@ -309,7 +309,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({ onOpenProject 
               onClick={() => goTo(safeIndex + 1)}
               disabled={filteredProjects.length < 2}
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#24324D] bg-[#101B2C] text-[#CBD5E1] transition-colors hover:border-[#38BDF8] hover:text-[#7DD3FC] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
-              aria-label="Next project"
+              aria-label="Proyek berikutnya"
             >
               <ArrowRight className="h-4 w-4" />
             </button>
