@@ -22,7 +22,7 @@ export const WelcomeAnimation = ({ onComplete }: WelcomeAnimationProps) => {
   }, [onComplete]);
 
   const statusLabel =
-    phase === 'boot' ? 'Loading' : phase === 'ready' ? 'Finalizing' : 'Welcome';
+    phase === 'boot' ? 'Memuat' : phase === 'ready' ? 'Menyiapkan' : 'Selamat Datang';
 
   return (
     <motion.div
@@ -30,7 +30,7 @@ export const WelcomeAnimation = ({ onComplete }: WelcomeAnimationProps) => {
       animate={{ opacity: phase === 'exit' ? 0 : 1 }}
       transition={{ duration: 0.45, ease: 'easeInOut' }}
       className="space-bg fixed inset-0 z-50 overflow-hidden text-[#E6F4FF] pointer-events-auto select-none"
-      aria-label="Loading portfolio"
+      aria-label="Memuat portofolio"
       aria-live="polite"
     >
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#38BDF8]/60 to-transparent" />
@@ -54,7 +54,7 @@ export const WelcomeAnimation = ({ onComplete }: WelcomeAnimationProps) => {
             Alif Fahri Octavianto
           </h1>
           <p className="mt-3 text-xs font-mono font-bold uppercase tracking-[0.22em] text-[#8EAEC9] sm:text-sm">
-            Fullstack &amp; AI Engineer • Cyber Security
+            Fullstack Developer &amp; AI Engineer Enthusiats
           </p>
 
           <div className="mt-9 w-full max-w-sm">
@@ -86,7 +86,7 @@ export const WelcomeAnimation = ({ onComplete }: WelcomeAnimationProps) => {
         onClick={onComplete}
         className="absolute right-4 top-4 z-20 rounded-lg border border-[#17304F] bg-[#081224]/90 px-3.5 py-2 text-xs font-mono font-bold text-[#BFE9FF] transition-colors hover:border-[#38BDF8]/60 hover:text-[#E6F4FF] cursor-pointer sm:right-6 sm:top-6 sm:text-sm"
       >
-        Skip
+        Lewati
       </button>
     </motion.div>
   );

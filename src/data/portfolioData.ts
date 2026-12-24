@@ -2,7 +2,7 @@ import type { ProfileData, Project, TechItem, ExperienceItem } from '../types/po
 
 export const profileData: ProfileData = {
   name: 'Alif Fahri Octavianto',
-  tagline: 'Fullstack Developer & AI Enthusiast',
+  tagline: 'Fullstack Developer & AI Engineer Enthusiats',
   education: 'Teknik Informatika • Universitas Dian Nuswantoro',
   status: 'Terbuka untuk proyek baru, kesempatan belajar, dan diskusi seputar pemrograman',
   bio: 'Pengembang perangkat lunak asal Kendal yang senang mengubah ide menjadi aplikasi yang benar-benar bermanfaat. Sehari-hari saya banyak bekerja dengan Go, Rust, dan ekosistem web modern di Linux, dengan fokus pada kecepatan, kerapian kode, dan keamanan.',

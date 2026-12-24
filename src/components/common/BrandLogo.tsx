@@ -47,13 +47,13 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
             Alif Fahri Octavianto
           </span>
           <span
-            className={`text-xs font-mono font-bold flex items-center gap-1 transition-colors duration-300 ${
+            className={`text-[10px] sm:text-xs font-mono font-bold flex items-center gap-1 transition-colors duration-300 ${
               theme === 'light'
                 ? 'text-[#38BDF8]'
                 : 'text-[#94A3B8]'
             }`}
           >
-            &gt;_ Fullstack &amp; AI Engineer
+            &gt;_ Fullstack Developer &amp; AI Engineer Enthusiats
           </span>
         </div>
       )}
